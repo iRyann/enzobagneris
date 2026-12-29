@@ -29,9 +29,9 @@ export function ContactInfo() {
             TRAVAILLONS ENSEMBLE
           </h2>
           <p className="font-serif text-nature-light/80 text-xl md:text-2xl leading-relaxed">
-            Une mission d'expertise, une animation pédagogique ou une escapade
-            en montagne ? Contactez-moi directement pour discuter de vos
-            besoins.
+            Une animation pour vos élèves, un programme nature pour votre CSE
+            ou une étude naturaliste sur votre site ? Contactez-moi
+            directement pour en parler.
           </p>
         </div>
 
@@ -79,7 +79,7 @@ export function ContactInfo() {
           <div className="flex items-center gap-3">
             <MapPin className="w-5 h-5" />
             <span className="font-serif text-lg">
-              Basé dans les Pyrénées, mobile en France
+              J'interviens à Toulouse et environs
             </span>
           </div>
 

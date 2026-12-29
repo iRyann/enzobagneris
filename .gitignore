@@ -39,3 +39,4 @@ cms/.env.*
 # Strapi generated
 cms/types/
 cms/.strapi-updater.json
+public/sitemap.xml

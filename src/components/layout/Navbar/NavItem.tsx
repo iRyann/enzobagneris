@@ -40,7 +40,7 @@ export function NavItem({
       to={{ pathname: item.to, hash: item.hash }}
       onClick={onClick}
       className={cn(
-        'font-serif text-sm tracking-widest transition-colors hover:text-nature-accent',
+        'whitespace-nowrap font-serif text-[0.8rem] xl:text-sm tracking-[0.14em] xl:tracking-widest transition-colors hover:text-nature-accent',
         isActive && item.hash === ''
           ? 'text-nature-accent font-bold'
           : isScrolled

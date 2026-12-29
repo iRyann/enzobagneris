@@ -10,7 +10,7 @@ export const activities: Activity[] = [
     fullDescription:
       'Un atelier pratique et théorique pour comprendre pourquoi nos jardins ont besoin de "petites bêtes" et comment leur offrir un gîte adapté aux cycles de la nature.',
     image: {
-      url: "/assets/images/blog/hotelInsectes.png",
+      url: "/assets/images/blog/hotelInsectes.webp",
       alt: "Atelier hôtel à insectes",
     },
     modules: {
@@ -73,7 +73,7 @@ export const activities: Activity[] = [
     fullDescription:
       "Une activité ludique et sportive pour développer l'autonomie, l'esprit d'équipe et la compréhension du territoire.",
     image: {
-      url: "/assets/images/presentation/home/service-randonnée.jpeg",
+      url: "/assets/images/presentation/home/service-randonnee.webp",
       alt: "Course d'orientation en pleine nature",
     },
     modules: {

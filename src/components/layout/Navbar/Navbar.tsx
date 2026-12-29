@@ -33,7 +33,7 @@ export function Navbar() {
         <Link
           to={{ pathname: '/', hash: '#home' }}
           onClick={closeMenu}
-          className={`flex items-center gap-2 font-display text-2xl tracking-widest font-bold ${
+          className={`flex shrink-0 items-center gap-2 whitespace-nowrap font-display text-xl xl:text-2xl tracking-widest font-bold ${
             isScrolled || location.pathname !== '/' ? 'text-nature-light' : 'text-nature-dark'
           }`}
         >
@@ -46,7 +46,7 @@ export function Navbar() {
           <span className="sm:hidden">EB</span>
         </Link>
 
-        <div className="hidden lg:flex gap-8">
+        <div className="hidden lg:flex gap-6 xl:gap-8">
           {navigationConfig.map((item) => (
             <NavItem
               key={item.label}

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "pnpm sitemap && vite build",
     "preview": "vite preview",
     "docs:dev": "pnpm -C docs start",
     "docs:build": "pnpm -C docs build",
@@ -13,7 +13,8 @@
     "cms:dev": "pnpm -C cms develop",
     "cms:build": "pnpm -C cms build",
     "cms:start": "pnpm -C cms start",
-    "cms:migrate-images": "pnpm -C cms migrate:images"
+    "cms:migrate-images": "pnpm -C cms migrate:images",
+    "sitemap": "node --env-file-if-exists=.env scripts/generate-sitemap.mjs"
   },
   "pnpm": {
     "onlyBuiltDependencies": [

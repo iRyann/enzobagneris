@@ -10,7 +10,7 @@
     "tags": ["Scolaire", "Montagne", "Faune"],
     "publishedAt": "Avril 2024",
     "coverImage": {
-      "url": "/assets/images/blog/observationRapaces.jpg",
+      "url": "/assets/images/blog/observationRapaces.webp",
       "alt": "Enfants en classe découverte observant la nature"
     },
     "featured": true
@@ -26,7 +26,7 @@
     "tags": ["Insectes", "Protocole", "BTS"],
     "publishedAt": "Avril 2024",
     "coverImage": {
-      "url": "/assets/images/blog/abeille.jpg",
+      "url": "/assets/images/blog/abeille.webp",
       "alt": "Atelier Phyt'Abeilles"
     },
     "featured": false
@@ -42,7 +42,7 @@
     "tags": ["Biodiversité", "Bricolage", "Collège"],
     "publishedAt": "Mai 2023",
     "coverImage": {
-      "url": "/assets/images/blog/hotelInsectes.png",
+      "url": "/assets/images/blog/hotelInsectes.webp",
       "alt": "Rénovation d'un hôtel à insectes"
     },
     "featured": false
@@ -58,7 +58,7 @@
     "tags": ["Randonnée", "Géologie", "Lycée"],
     "publishedAt": "Avril 2023",
     "coverImage": {
-      "url": "/assets/images/blog/service-randonnée.jpeg",
+      "url": "/assets/images/blog/service-randonnee.webp",
       "alt": "Randonnée dans les Pyrénées"
     },
     "featured": false

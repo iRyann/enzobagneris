@@ -12,7 +12,7 @@ export function ServicesTeaser() {
       <div className="site-container">
         <div className="text-center mb-16 md:mb-24 relative">
           <h2 className="font-display text-5xl md:text-7xl text-nature-dark relative inline-block pb-6">
-            ACTIVITÉS PRO
+            SERVICES
             <span className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-24 h-2 bg-nature-accent rounded-full"></span>
           </h2>
           <p className="mt-8 text-xl text-nature-muted font-serif">

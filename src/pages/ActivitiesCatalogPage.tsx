@@ -1,309 +1,240 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { PageHeader } from '@/components/ui';
 import { activityAudiences } from '@/data/activities';
-import { useActivities } from '@/hooks';
+import { useActivities, usePageMeta } from '@/hooks';
 import type { Activity, ActivityAudience } from '@/types';
 
+const AUDIENCE_LABELS: Record<string, string> = {
+  'Grand Public': 'Grand public',
+  Scolaires: 'Scolaires',
+  'Entreprises (RSE)': 'Entreprises · CSE',
+};
+
 /**
- * Catalogue des activites.
+ * Page Services : catalogue des activites.
+ *
+ * La fiche d'une activite s'ouvre avec ?fiche=<id> : le lien se partage,
+ * et le bouton retour du navigateur ramene au catalogue.
  */
 export function ActivitiesCatalogPage() {
-  const [selectedActivity, setSelectedActivity] = useState<Activity | null>(null);
+  const [params, setParams] = useSearchParams();
   const { activities, loading } = useActivities();
+  const ficheId = params.get('fiche');
+  const selected = ficheId ? activities.find((a) => a.id === ficheId) : undefined;
 
-  if (selectedActivity) {
-    return (
-      <div className="bg-nature-light min-h-screen pt-24 pb-20 animate-in fade-in duration-700">
-        <ActivitySheet activity={selectedActivity} onBack={() => setSelectedActivity(null)} />
-      </div>
-    );
-  }
-
-  return (
-    <div className="bg-nature-light min-h-screen pt-24 pb-20 animate-in fade-in duration-700">
-      <ActivitiesHero />
-      <ActivitiesGrid activities={activities} loading={loading} onSelect={setSelectedActivity} />
-      <CustomProjectCta />
-      <AudienceSection />
-    </div>
+  usePageMeta(
+    selected
+      ? {
+          title: `${selected.title} · Services`,
+          description: selected.shortDescription,
+          path: `/services?fiche=${selected.id}`,
+          image: selected.image.url,
+        }
+      : {
+          title: 'Services : animations nature pour écoles, CSE et grand public',
+          description:
+            "Ateliers nature à Toulouse et environs : chaque activité se décline pour les scolaires, les entreprises (CSE, RSE) et le grand public.",
+          path: '/services',
+        },
   );
-}
 
-function ActivitiesHero() {
+  const open = (id: string) => {
+    setParams({ fiche: id });
+    window.scrollTo({ top: 0 });
+  };
+
   return (
-    <section className="bg-nature-dark text-nature-light pt-12 pb-24">
-      <div className="site-container text-center">
-        <p className="text-nature-accent font-display font-bold uppercase tracking-widest text-xs mb-4">
-          Médiation scientifique
-        </p>
-        <h1 className="font-display text-5xl md:text-7xl mb-6">Catalogue des activités</h1>
-        <p className="font-serif text-lg md:text-xl text-nature-light/80 max-w-3xl mx-auto leading-relaxed">
-          Découvrez des animations modulaires conçues pour éveiller la curiosité et renforcer
-          l&apos;engagement écologique, du terrain à la salle de classe.
-        </p>
+    <div className="pt-28 pb-20 md:pt-32 animate-in fade-in duration-700">
+      <div className="site-container max-w-6xl">
+        {selected ? (
+          <ActivitySheet activity={selected} />
+        ) : (
+          <>
+            <PageHeader
+              eyebrow="Services"
+              title="Ateliers & animations nature"
+              lede={
+                <>
+                  Chaque activité se décline pour trois publics : <strong>scolaires</strong>,{' '}
+                  <strong>entreprises et CSE</strong>, <strong>grand public</strong>. Le contenu,
+                  la durée et le niveau s'adaptent à vos objectifs, à Toulouse et environs.
+                </>
+              }
+            />
+            <ActivitiesGrid activities={activities} loading={loading} onOpen={open} />
+            <CustomProjectCta />
+          </>
+        )}
       </div>
-    </section>
+    </div>
   );
 }
 
 function ActivitiesGrid({
   activities,
   loading,
-  onSelect,
+  onOpen,
 }: {
   activities: Activity[];
   loading: boolean;
-  onSelect: (activity: Activity) => void;
+  onOpen: (id: string) => void;
 }) {
   return (
-    <section className="site-container py-20">
-      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
-        {loading
-          ? Array.from({ length: 2 }).map((_, i) => (
-              <div key={i} className="bg-white rounded-3xl overflow-hidden shadow-lg border border-nature-dark/10 h-96 animate-pulse" />
-            ))
-          : activities.map((activity) => (
-          <button
-            key={activity.id}
-            type="button"
-            onClick={() => onSelect(activity)}
-            className="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all text-left border border-nature-dark/10 flex flex-col"
-          >
-            <div className="h-64 overflow-hidden">
-              <img
-                src={activity.image.url}
-                alt={activity.image.alt}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-            </div>
-            <div className="p-8 flex flex-col flex-grow">
-              <span className="text-[11px] uppercase font-bold tracking-widest text-nature-accent mb-2">
-                {activity.category}
-              </span>
-              <h3 className="text-2xl font-display text-nature-dark mb-4">{activity.title}</h3>
-              <p className="text-sm text-nature-muted mb-8 flex-grow font-serif">
-                {activity.shortDescription}
-              </p>
-              <span className="text-nature-dark font-bold text-xs uppercase tracking-widest flex items-center group-hover:text-nature-accent transition-colors">
-                Consulter la fiche
-                <svg
-                  className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </span>
-            </div>
-          </button>
-        ))}
-
-        <div className="bg-nature-light border-2 border-dashed border-nature-dark/20 rounded-3xl p-8 flex flex-col justify-center items-center text-center space-y-4 min-h-[360px]">
-          <div className="w-12 h-12 bg-nature-accent/10 rounded-full flex items-center justify-center">
-            <svg className="w-6 h-6 text-nature-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
-            </svg>
-          </div>
-          <h3 className="text-xl font-display text-nature-dark">Projet sur mesure</h3>
-          <p className="text-sm text-nature-muted px-4 font-serif">
-            Une thématique précise ? Je crée des animations personnalisées selon vos besoins.
-          </p>
-          <Link
-            to={{ pathname: '/', hash: '#contact' }}
-            className="text-nature-accent font-bold uppercase text-[11px] tracking-widest"
-          >
-            Nous contacter
-          </Link>
-        </div>
-      </div>
-    </section>
+    <ul className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      {loading
+        ? Array.from({ length: 3 }).map((_, i) => (
+            <li key={i} className="aspect-[4/3] animate-pulse rounded-2xl bg-nature-dark/10" />
+          ))
+        : activities.map((activity) => (
+            <li key={activity.id}>
+              <button type="button" onClick={() => onOpen(activity.id)} className="group block w-full text-left">
+                <div className="overflow-hidden rounded-2xl">
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src={activity.image.url}
+                    alt={activity.image.alt}
+                    className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <p className="mt-5 font-display text-xs tracking-[0.2em] text-nature-accent">
+                  {activity.category.toUpperCase()}
+                </p>
+                <h2 className="mt-1 font-heading text-2xl font-semibold leading-snug text-nature-dark">
+                  {activity.title}
+                </h2>
+                <p className="mt-2 leading-relaxed text-nature-text/80">{activity.shortDescription}</p>
+                <span className="mt-4 inline-flex items-center gap-2 font-display text-xs tracking-[0.15em] text-nature-dark group-hover:text-nature-accent transition-colors">
+                  VOIR LA FICHE
+                  <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
+                </span>
+              </button>
+            </li>
+          ))}
+    </ul>
   );
 }
 
-function ActivitySheet({ activity, onBack }: { activity: Activity; onBack: () => void }) {
-  const [selectedTarget, setSelectedTarget] = useState<ActivityAudience>('Grand Public');
+function ActivitySheet({ activity }: { activity: Activity }) {
+  const [params, setParams] = useSearchParams();
+  const audiences = (activityAudiences as readonly ActivityAudience[]).filter((a) => activity.modules[a]);
+  const requested = params.get('public') as ActivityAudience | null;
+  const current: ActivityAudience | undefined =
+    requested && audiences.includes(requested) ? requested : audiences[0];
+  const module = current ? activity.modules[current] : undefined;
 
-  const currentModule = activity.modules[selectedTarget];
-  const targets = activityAudiences;
+  const select = (audience: ActivityAudience) =>
+    setParams({ fiche: activity.id, public: audience }, { replace: true });
 
   return (
-    <div className="site-container">
-      <button
-        type="button"
-        onClick={onBack}
-        className="flex items-center text-nature-dark hover:text-nature-accent mb-10 group transition-colors font-semibold"
+    <article>
+      <Link
+        to="/services"
+        className="group inline-flex items-center gap-2 font-display text-xs tracking-[0.15em] text-nature-dark hover:text-nature-accent transition-colors"
       >
-        <svg className="w-4 h-4 mr-2 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-        </svg>
-        Retour au catalogue
-      </button>
+        <ArrowLeft size={14} className="transition-transform group-hover:-translate-x-1" />
+        TOUS LES SERVICES
+      </Link>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
         <div>
-          <div className="overflow-hidden rounded-3xl shadow-2xl mb-8 border border-nature-dark/10">
-            <img src={activity.image.url} alt={activity.image.alt} className="w-full h-96 object-cover" />
-          </div>
-          <div className="space-y-6">
-            <span className="inline-block px-3 py-1 bg-nature-accent text-nature-light text-xs font-bold tracking-widest uppercase rounded-full">
-              {activity.category}
-            </span>
-            <h1 className="text-4xl md:text-5xl font-display text-nature-dark">{activity.title}</h1>
-            <p className="text-lg leading-relaxed text-nature-muted font-serif">
-              &ldquo;{activity.fullDescription}&rdquo;
-            </p>
-          </div>
+          <img
+            src={activity.image.url}
+            alt={activity.image.alt}
+            className="aspect-[4/3] w-full rounded-2xl object-cover"
+          />
+          <p className="mt-6 font-display text-xs tracking-[0.2em] text-nature-accent">
+            {activity.category.toUpperCase()}
+          </p>
+          <h1 className="mt-1 font-display text-4xl leading-tight text-nature-dark md:text-5xl">
+            {activity.title}
+          </h1>
+          <p className="mt-4 text-lg leading-relaxed text-nature-text/80">{activity.fullDescription}</p>
         </div>
 
-        <div className="bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-nature-dark/10 flex flex-col">
-          <div className="mb-10">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-nature-accent mb-6">
-              Personnaliser l&apos;offre pour :
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              {targets.map((target) => (
+        <div>
+          <p className="font-display text-xs tracking-[0.2em] text-nature-muted">CHOISIR UN PUBLIC</p>
+          <div role="tablist" aria-label="Public" className="mt-3 flex flex-wrap gap-2">
+            {audiences.map((audience) => {
+              const active = audience === current;
+              return (
                 <button
-                  key={target}
+                  key={audience}
                   type="button"
-                  onClick={() => setSelectedTarget(target)}
-                  className={`w-full px-4 py-2 rounded-full text-sm font-medium transition-all ${
-                    selectedTarget === target
-                      ? 'bg-nature-dark text-nature-light shadow-lg'
-                      : 'bg-nature-light text-nature-dark hover:bg-nature-accent/10'
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => select(audience)}
+                  className={`rounded-full border px-5 py-2 text-sm transition-colors ${
+                    active
+                      ? 'border-nature-dark bg-nature-dark text-nature-light'
+                      : 'border-nature-dark/25 text-nature-dark hover:border-nature-dark'
                   }`}
                 >
-                  {target}
+                  {AUDIENCE_LABELS[audience] ?? audience}
                 </button>
-              ))}
-            </div>
+              );
+            })}
           </div>
 
-          <div className="flex-grow space-y-8">
-            <div className="border-l-4 border-nature-accent pl-6 py-2">
-              <h2 className="text-3xl font-display text-nature-dark mb-3">{currentModule.title}</h2>
-              <p className="text-nature-muted">{currentModule.description}</p>
-            </div>
+          {module && (
+            <div role="tabpanel" className="mt-8 border-t border-nature-dark/15 pt-8">
+              <h2 className="font-heading text-3xl font-semibold leading-snug text-nature-dark">{module.title}</h2>
+              <p className="mt-3 leading-relaxed text-nature-text/85">{module.description}</p>
 
-            <div className="grid grid-cols-2 gap-4">
-              <div className="bg-nature-light p-4 rounded-xl border border-nature-dark/5">
-                <h4 className="text-[10px] uppercase font-bold tracking-widest text-nature-accent mb-1">
-                  Durée
-                </h4>
-                <p className="font-medium text-nature-dark">{currentModule.duration}</p>
-              </div>
-              <div className="bg-nature-light p-4 rounded-xl border border-nature-dark/5">
-                <h4 className="text-[10px] uppercase font-bold tracking-widest text-nature-accent mb-1">
-                  Public
-                </h4>
-                <p className="font-medium text-nature-dark">{selectedTarget}</p>
-              </div>
-            </div>
+              <dl className="mt-6 grid grid-cols-2 divide-x divide-nature-dark/10 border-y border-nature-dark/10 py-4">
+                <div className="pr-4">
+                  <dt className="font-display text-xs tracking-[0.2em] text-nature-muted">DURÉE</dt>
+                  <dd className="mt-1 font-heading text-lg text-nature-dark">{module.duration}</dd>
+                </div>
+                <div className="pl-4">
+                  <dt className="font-display text-xs tracking-[0.2em] text-nature-muted">PUBLIC</dt>
+                  <dd className="mt-1 font-heading text-lg text-nature-dark">{current && (AUDIENCE_LABELS[current] ?? current)}</dd>
+                </div>
+              </dl>
 
-            <div>
-              <h4 className="text-sm font-bold text-nature-dark mb-4">
-                Objectifs pédagogiques & clés :
-              </h4>
-              <ul className="space-y-3">
-                {currentModule.keyLearning.map((item) => (
-                  <li key={item} className="flex items-start">
-                    <span className="text-nature-accent mr-3">●</span>
-                    <span className="text-sm text-nature-muted">{item}</span>
+              <h3 className="mt-8 font-display text-xs tracking-[0.2em] text-nature-muted">CE QUE L'ON Y APPREND</h3>
+              <ul className="mt-3 space-y-2 leading-relaxed text-nature-text/85">
+                {module.keyLearning.map((item: string) => (
+                  <li key={item} className="relative pl-5 before:absolute before:left-0 before:top-[0.75em] before:h-px before:w-2.5 before:bg-nature-accent">
+                    {item}
                   </li>
                 ))}
               </ul>
-            </div>
 
-            <div className="pt-6 border-t border-nature-dark/10 flex flex-col space-y-4">
-              <Link
-                to={{ pathname: '/', hash: '#contact' }}
-                className="w-full py-4 px-8 bg-nature-dark text-nature-light rounded-xl font-bold uppercase tracking-widest text-sm shadow-xl hover:bg-nature-accent transition-colors text-center"
-              >
-                Demander un devis personnalisé
-              </Link>
-              <p className="text-xs text-nature-muted text-center">
-                Vous souhaitez une version sur mesure ? Nous la concevons ensemble.
-              </p>
+              <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <Link
+                  to={{ pathname: '/', hash: '#contact' }}
+                  className="rounded-full bg-nature-dark px-7 py-3 font-display text-sm tracking-[0.15em] text-nature-light hover:bg-nature-accent transition-colors"
+                >
+                  DEMANDER UN DEVIS
+                </Link>
+                <p className="text-sm text-nature-muted">Format et contenu ajustables à votre groupe.</p>
+              </div>
             </div>
-          </div>
+          )}
         </div>
       </div>
-    </div>
+    </article>
   );
 }
 
 function CustomProjectCta() {
   return (
-    <section className="bg-nature-accent/10 py-16">
-      <div className="site-container text-center">
-        <h2 className="font-display text-3xl md:text-4xl text-nature-dark mb-4">
-          Un besoin spécifique ?
-        </h2>
-        <p className="font-serif text-lg text-nature-muted max-w-2xl mx-auto mb-8">
-          Chaque public, chaque territoire, chaque objectif compte. Construisons ensemble une
-          animation qui vous ressemble.
+    <section className="mt-20 flex flex-col gap-6 border-t border-nature-dark/15 pt-10 md:flex-row md:items-center md:justify-between">
+      <div>
+        <h2 className="font-heading text-2xl font-semibold text-nature-dark">Un besoin spécifique ?</h2>
+        <p className="mt-2 max-w-xl leading-relaxed text-nature-text/80">
+          Une thématique précise, un site à étudier, un programme sur l'année : je conçois des
+          interventions sur mesure.
         </p>
-        <Link
-          to={{ pathname: '/', hash: '#contact' }}
-          className="inline-flex items-center justify-center px-10 py-4 bg-nature-dark text-nature-light font-display tracking-widest hover:bg-nature-accent transition-colors shadow-xl rounded-full"
-        >
-          Contacter Enzo
-        </Link>
       </div>
-    </section>
-  );
-}
-
-function AudienceSection() {
-  return (
-    <section className="py-24">
-      <div className="site-container grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-        <div>
-          <h2 className="font-display text-3xl md:text-4xl text-nature-dark mb-6">
-            Un catalogue modulaire pour tous les publics
-          </h2>
-          <p className="font-serif text-lg text-nature-muted mb-8">
-            Chaque activité se déclinera selon vos contraintes et vos objectifs : cycles scolaires,
-            politiques RSE, formats courts ou immersifs. Nous ajustons le contenu, le rythme et le
-            niveau d&apos;intervention.
-          </p>
-          <div className="space-y-4">
-            <div className="flex items-center gap-4">
-              <div className="w-10 h-10 bg-nature-accent/10 rounded-full flex items-center justify-center text-nature-accent">
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 14l9-5-9-5-9 5 9 5z" />
-                  <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
-                </svg>
-              </div>
-              <span className="font-medium text-nature-dark">Scolaires (cycle 1 à lycée)</span>
-            </div>
-            <div className="flex items-center gap-4">
-              <div className="w-10 h-10 bg-nature-accent/10 rounded-full flex items-center justify-center text-nature-accent">
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                </svg>
-              </div>
-              <span className="font-medium text-nature-dark">Entreprises & engagements RSE</span>
-            </div>
-            <div className="flex items-center gap-4">
-              <div className="w-10 h-10 bg-nature-accent/10 rounded-full flex items-center justify-center text-nature-accent">
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path d="M3 10h18M7 15h10M9 19h6M12 3v4" />
-                </svg>
-              </div>
-              <span className="font-medium text-nature-dark">Grand public et associations locales</span>
-            </div>
-          </div>
-        </div>
-        <div className="relative">
-          <div className="absolute -inset-4 bg-nature-accent/20 rounded-3xl rotate-2"></div>
-          <img
-            src="/assets/images/presentation/home/service-rse.jpg"
-            alt="Médiation scientifique en entreprise"
-            className="relative rounded-3xl shadow-xl w-full h-full object-cover"
-          />
-        </div>
-      </div>
+      <Link
+        to={{ pathname: '/', hash: '#contact' }}
+        className="shrink-0 self-start rounded-full border border-nature-dark/30 px-7 py-3 font-display text-sm tracking-[0.15em] text-nature-dark hover:bg-nature-dark hover:text-nature-light transition-colors md:self-auto"
+      >
+        EN PARLER
+      </Link>
     </section>
   );
 }

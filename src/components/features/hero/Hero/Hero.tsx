@@ -29,12 +29,6 @@ export function Hero() {
               <span className="bg-nature-accent text-nature-light px-6 py-2 lg:py-[clamp(0.25rem,0.9svh,0.5rem)] text-xl md:text-2xl lg:text-[clamp(1.05rem,2.6svh,1.5rem)] font-heading italic -rotate-2 shadow-lg">
                 Animateur nature
               </span>
-              <span className="flex items-center gap-3 text-2xl md:text-3xl lg:text-[clamp(1.2rem,3.2svh,1.875rem)] font-serif text-nature-dark mt-2 lg:mt-0">
-                <span className="italic font-light">&</span>
-                <span className="bg-nature-soft text-nature-dark px-6 py-2 lg:py-[clamp(0.25rem,0.9svh,0.5rem)] rotate-1 border border-nature-dark/20 shadow-md">
-                  Initiateur montagnisme
-                </span>
-              </span>
             </div>
           </div>
 

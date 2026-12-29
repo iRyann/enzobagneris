@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, Calendar, Share2, Tag } from 'lucide-react';
-import { useBlogPost, useSanitizedHTML } from '@/hooks';
+import { useBlogPost, usePageMeta, useSanitizedHTML } from '@/hooks';
 
 /**
  * Article de blog detaille.
@@ -10,6 +10,15 @@ export function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
   const { post, loading } = useBlogPost(slug);
   const { sanitized, error } = useSanitizedHTML(post?.content || '');
+
+  usePageMeta({
+    title: post?.title,
+    description: post?.excerpt || post?.subtitle || undefined,
+    path: slug ? `/blog/${slug}` : undefined,
+    image: post?.coverImage?.url || undefined,
+    type: 'article',
+    noindex: !loading && !post,
+  });
 
   useEffect(() => {
     window.scrollTo(0, 0);

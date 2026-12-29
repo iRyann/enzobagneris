@@ -6,7 +6,7 @@
     "email": "contact@enzobagneris.fr",
     "license": "Permis B",
     "photo": {
-      "url": "/assets/images/presentation/home/profile.jpeg",
+      "url": "/assets/images/presentation/home/profile.webp",
       "alt": "Enzo Bagneris"
     }
   },
@@ -65,13 +65,18 @@
       "title": "Bac professionnel GMNF",
       "organization": "LPA Oloron",
       "period": "2024",
-      "highlights": ["Gestion des Milieux Naturels et de la Faune."]
+      "highlights": [
+        "Gestion des Milieux Naturels et de la Faune."
+      ]
     },
     {
       "title": "Brevet d'initiateur montagnisme",
       "organization": "LPA Oloron",
       "period": "2024",
-      "highlights": ["Encadrement de groupes en montagne."]
+      "highlights": [
+        "Encadrement de groupes en montagne.",
+        "Brevet fédéral FFM, gage de sécurité et d'encadrement certifié."
+      ]
     }
   ],
   "certifications": [
@@ -104,6 +109,17 @@
       ]
     }
   ],
-  "qualities": ["Investi", "Esprit d'équipe", "Affable", "Soigneux", "Autonome", "Créatif"],
-  "interests": ["Randonnée", "Terrariums", "Graphisme"]
+  "qualities": [
+    "Investi",
+    "Esprit d'équipe",
+    "Affable",
+    "Soigneux",
+    "Autonome",
+    "Créatif"
+  ],
+  "interests": [
+    "Randonnée",
+    "Terrariums",
+    "Graphisme"
+  ]
 }

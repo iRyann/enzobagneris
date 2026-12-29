@@ -7,7 +7,7 @@
     "target": "Scolaire (3 à 6 ans)",
     "description": "Programme immersif en montagne pour les 3-6 ans.",
     "coverImage": {
-      "url": "/assets/images/blog/observationRapaces.jpg",
+      "url": "/assets/images/blog/observationRapaces.webp",
       "alt": "Classe découverte en montagne"
     },
     "principlesEnvironmental": [
@@ -50,7 +50,7 @@
     "target": "Primaire à BTS",
     "description": "Atelier scientifique autour des pollinisateurs et des protocoles.",
     "coverImage": {
-      "url": "/assets/images/blog/abeille.jpg",
+      "url": "/assets/images/blog/abeille.webp",
       "alt": "Atelier Phyt'Abeille"
     },
     "principlesEnvironmental": [
@@ -93,7 +93,7 @@
     "target": "Collégiens / Grand Public",
     "description": "Chantier participatif pour créer des habitats adaptés aux auxiliaires.",
     "coverImage": {
-      "url": "/assets/images/blog/hotelInsectes.png",
+      "url": "/assets/images/blog/hotelInsectes.webp",
       "alt": "Hôtel à insectes"
     },
     "principlesEnvironmental": [
@@ -132,7 +132,7 @@
     "target": "Collège (4ème/3ème) & Lycée",
     "description": "Sortie immersive en montagne pour lire le paysage.",
     "coverImage": {
-      "url": "/assets/images/blog/service-randonnée.jpeg",
+      "url": "/assets/images/blog/service-randonnee.webp",
       "alt": "Randonnée découverte"
     },
     "principlesEnvironmental": [

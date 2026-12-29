@@ -20,7 +20,7 @@ export function BlogCard({ post }: BlogCardProps) {
         className="block overflow-hidden rounded-2xl mb-6 shadow-md hover:shadow-xl transition-all duration-300"
       >
         <div className="relative h-80 overflow-hidden">
-          <img
+          <img loading="lazy" decoding="async"
             src={post.coverImage.url}
             alt={post.coverImage.alt}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

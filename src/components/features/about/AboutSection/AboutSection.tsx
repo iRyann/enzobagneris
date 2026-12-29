@@ -11,7 +11,7 @@ export function AboutSection() {
       <div className="site-container">
         <div className="text-center mb-10">
           <p className="font-heading italic text-2xl md:text-3xl text-nature-dark/80">
-            "Ils m'ont fait confiance"
+            « Ils m'ont fait confiance »
           </p>
         </div>
 
@@ -20,8 +20,8 @@ export function AboutSection() {
         <div className="grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-10 md:gap-16 items-center max-w-5xl mx-auto">
           <div className="order-2 md:order-1 w-full max-w-[15rem] md:max-w-sm mx-auto">
             <div className="w-full aspect-square rounded-full overflow-hidden border-8 border-nature-soft shadow-xl">
-              <img
-                src="/assets/images/presentation/home/profile.jpeg"
+              <img loading="lazy" decoding="async"
+                src="/assets/images/presentation/home/profile.webp"
                 alt="Enzo Bagneris en nature"
                 className="w-full h-full object-cover"
               />
@@ -41,9 +41,8 @@ export function AboutSection() {
 
             <p className="text-lg leading-relaxed text-nature-text">
               Diplômé en{" "}
-              <strong>Gestion des Milieux Naturels et de la Faune</strong> et{" "}
-              <strong>Initiateur Montagnisme</strong>, je combine expertise
-              technique et passion pour la transmission.
+              <strong>Gestion des Milieux Naturels et de la Faune</strong>, je
+              combine expertise technique et passion pour la transmission.
             </p>
 
             <div className="pt-2">

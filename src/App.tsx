@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { QueryClientProvider } from '@tanstack/react-query';
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { PageLayout } from '@/components/layout';
 import { queryClient } from '@/lib/queryClient';
 import {
@@ -10,8 +10,9 @@ import {
   BlogPostPage,
   CVPage,
   HomePage,
+  LegalPage,
+  NotFoundPage,
   PortfolioPage,
-  ServicesPage,
 } from '@/pages';
 
 /**
@@ -50,10 +51,12 @@ export default function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/portfolio" element={<PortfolioPage />} />
             <Route path="/services" element={<ActivitiesCatalogPage />} />
-            <Route path="/services-prestations" element={<ServicesPage />} />
+            <Route path="/services-prestations" element={<Navigate to="/services" replace />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<BlogPostPage />} />
             <Route path="/about" element={<CVPage />} />
+            <Route path="/mentions-legales" element={<LegalPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </PageLayout>
       </BrowserRouter>

@@ -1,4 +1,5 @@
 import { Eye, FileSearch, PenTool } from "lucide-react";
+import { Link } from "react-router-dom";
 
 /**
  * Section d'illustration scientifique.
@@ -14,7 +15,7 @@ export function ScientificIllustration() {
           <div className="lg:w-1/3 space-y-8">
             <div>
               <h2 className="font-display text-4xl md:text-5xl leading-tight mb-4">
-                MÉDIATION VISUELLE & ILLUSTRATION
+                Médiation visuelle & illustration
               </h2>
               <div className="h-1 w-24 bg-nature-accent mb-6"></div>
               <p className="font-serif text-nature-light/80 text-lg leading-relaxed">
@@ -64,9 +65,12 @@ export function ScientificIllustration() {
               </div>
             </div>
 
-            <button className="mt-4 border border-nature-light/30 px-8 py-3 rounded-full hover:bg-nature-light hover:text-nature-dark transition-all duration-300 font-display tracking-widest text-sm">
+            <Link
+              to={{ pathname: "/", hash: "#contact" }}
+              className="inline-block mt-4 border border-nature-light/30 px-8 py-3 rounded-full hover:bg-nature-light hover:text-nature-dark transition-all duration-300 font-display tracking-widest text-sm"
+            >
               COMMANDER UN SUPPORT
-            </button>
+            </Link>
           </div>
 
           <div className="lg:w-2/3 w-full flex justify-center">
@@ -74,8 +78,8 @@ export function ScientificIllustration() {
               <div className="absolute inset-0 bg-black/20 transform rotate-2 blur-lg rounded-sm transition-transform duration-500 group-hover:rotate-0"></div>
 
               <div className="relative bg-[#EAE5D9] p-2 md:p-4 rounded-sm transform rotate-1 transition-transform duration-500 group-hover:rotate-0 shadow-2xl">
-                <img
-                  src="/assets/images/portfolio/ficheEspeceModel.png"
+                <img loading="lazy" decoding="async"
+                  src="/assets/images/portfolio/ficheEspeceModel.webp"
                   alt="Fiche Espèce Milan Royal - Conception Graphique Enzo Bagneris"
                   className="w-full max-w-lg h-auto object-cover border border-nature-dark/10"
                 />
