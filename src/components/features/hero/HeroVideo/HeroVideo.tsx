@@ -6,9 +6,9 @@ import heroVideo from "@/assets/videos/hero.mp4";
  */
 export function HeroVideo() {
   return (
-    <div className="relative flex justify-center md:justify-end mt-12 md:mt-0 h-full">
+    <div className="relative flex justify-center lg:justify-end items-center">
       <div
-        className="relative w-full max-w-lg md:max-w-xl lg:max-w-2xl aspect-[3/4] md:aspect-[4/5] lg:aspect-square overflow-hidden shadow-2xl transform translate-x-4 md:translate-x-0 group transition-all duration-700"
+        className="relative w-full max-w-[22rem] md:max-w-md lg:max-w-[min(100%,34rem)] aspect-[4/5] lg:aspect-square overflow-hidden shadow-2xl group transition-all duration-700"
         style={{ borderRadius: "48% 52% 68% 32% / 42% 66% 34% 58%" }}
       >
         <video

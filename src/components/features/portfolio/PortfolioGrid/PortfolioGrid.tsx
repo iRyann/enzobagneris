@@ -35,7 +35,7 @@ export function PortfolioGrid({
     <Section variant="light" className="relative bg-nature-light/50">
       <div className="absolute top-20 left-10 w-24 h-24 bg-nature-accent rounded-full blur-3xl opacity-20"></div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="site-container relative z-10">
         <div className="mb-16">
           <span className="font-heading italic text-2xl text-nature-accent block mb-2">Portfolio</span>
           <h2 className="font-display text-5xl md:text-6xl text-nature-dark">{title}</h2>
@@ -58,7 +58,7 @@ export function PortfolioGrid({
 function PortfolioGridSkeleton() {
   return (
     <Section variant="light" className="bg-nature-light/50">
-      <div className="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <div className="site-container grid grid-cols-1 lg:grid-cols-2 gap-12">
         {[1, 2, 3, 4].map((i) => (
           <div key={i} className="h-96 bg-nature-dark/10 rounded-3xl animate-pulse" />
         ))}

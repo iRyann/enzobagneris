@@ -15,7 +15,7 @@ export interface MobileMenuProps {
  */
 export function MobileMenu({ items, onClose }: MobileMenuProps) {
   return (
-    <div className="md:hidden absolute top-0 left-0 w-full h-screen bg-nature-light z-50 animate-in slide-in-from-top duration-300">
+    <div className="lg:hidden absolute top-0 left-0 w-full h-[100svh] bg-nature-light z-50 animate-in slide-in-from-top duration-300">
       <div className="p-6 flex justify-between items-center border-b border-nature-dark/10">
         <span className="font-display font-bold text-xl text-nature-dark">MENU</span>
         <button onClick={onClose} aria-label="Fermer le menu">

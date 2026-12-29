@@ -11,7 +11,7 @@ export function BlogList() {
   if (loading) {
     return (
       <div className="bg-nature-light min-h-screen pt-24 pb-12">
-        <div className="container mx-auto px-6">
+        <div className="site-container">
           <BlogHeader />
           <div className="grid md:grid-cols-2 gap-12">
             {[1, 2, 3, 4].map((i) => (
@@ -26,7 +26,7 @@ export function BlogList() {
   if (error) {
     return (
       <div className="bg-nature-light min-h-screen pt-24 pb-12">
-        <div className="container mx-auto px-6 text-center">
+        <div className="site-container text-center">
           <h2 className="font-display text-3xl text-nature-dark mb-4">Erreur de chargement</h2>
           <p className="text-nature-muted">{error.message}</p>
         </div>
@@ -36,7 +36,7 @@ export function BlogList() {
 
   return (
     <div className="bg-nature-light min-h-screen pt-24 pb-12">
-      <div className="container mx-auto px-6">
+      <div className="site-container">
         <BlogHeader />
         <div className="grid md:grid-cols-2 gap-12">
           {posts.map((post) => (

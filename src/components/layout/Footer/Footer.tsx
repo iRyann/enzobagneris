@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 export function Footer() {
   return (
     <footer className="bg-nature-light border-t border-nature-dark/10 py-12">
-      <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div className="site-container flex flex-col md:flex-row justify-between items-center gap-6">
         <div className="text-center md:text-left">
           <Link
             to={{ pathname: '/', hash: '#home' }}

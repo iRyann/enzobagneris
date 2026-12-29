@@ -7,21 +7,21 @@ import { HeroVideo } from '../HeroVideo/HeroVideo';
  */
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <section className="relative flex items-center overflow-hidden pt-28 pb-20 lg:min-h-[100svh] lg:pt-24 lg:pb-16">
       <div className="absolute top-0 w-full h-full pointer-events-none opacity-10">
         <div className="absolute top-20 right-10 w-64 h-64 bg-nature-accent rounded-full blur-3xl"></div>
         <div className="absolute bottom-20 left-10 w-80 h-80 bg-nature-dark rounded-full blur-3xl"></div>
       </div>
 
-      <div className="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
-        <div className="text-center md:text-left space-y-10 z-20">
+      <div className="site-container grid lg:grid-cols-2 gap-12 lg:gap-16 items-center relative z-10">
+        <div className="text-center lg:text-left space-y-8 lg:space-y-10 z-20">
           <div className="space-y-4">
             <p className="font-heading italic text-2xl text-nature-accent">Bonjour, je suis</p>
-            <h1 className="font-display text-[clamp(3rem,6vw,5rem)] md:text-[clamp(4rem,7vw,6rem)] lg:text-[clamp(5rem,8vw,7rem)] text-nature-dark leading-[0.9]">
+            <h1 className="font-display text-[clamp(3rem,9vw,6.5rem)] text-nature-dark leading-[0.9]">
               ENZO<br />BAGNERIS
             </h1>
 
-            <div className="flex flex-col items-center md:items-start gap-4 mt-8">
+            <div className="flex flex-col items-center lg:items-start gap-4 mt-8">
               <span className="bg-nature-accent text-nature-light px-6 py-2 text-xl md:text-2xl font-heading italic transform -rotate-2 shadow-lg">
                 Animateur nature
               </span>
@@ -34,8 +34,8 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="relative py-4 md:pl-8 border-l-4 border-nature-accent/30">
-            <p className="font-serif text-nature-text text-xl md:text-2xl leading-relaxed text-pretty">
+          <div className="relative max-w-xl mx-auto lg:mx-0 py-2 lg:py-4 lg:pl-8 lg:border-l-4 lg:border-nature-accent/30">
+            <p className="font-serif text-nature-text text-lg md:text-xl xl:text-2xl leading-relaxed text-pretty">
               <strong className="text-nature-dark font-bold">
                 Médiateur scientifique environnemental
               </strong>
@@ -62,7 +62,7 @@ export function Hero() {
 
       <Link
         to={{ pathname: '/', hash: '#about' }}
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce text-nature-dark/50 hover:text-nature-dark transition-colors z-20"
+        className="hidden lg:block absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce text-nature-dark/50 hover:text-nature-dark transition-colors z-20"
       >
         <ArrowDown size={32} />
       </Link>

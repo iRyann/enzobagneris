@@ -18,7 +18,7 @@ export function BlogPost() {
   if (loading) {
     return (
       <div className="min-h-screen bg-nature-light pt-24 pb-20">
-        <div className="container mx-auto px-6">
+        <div className="site-container">
           <div className="h-[50vh] bg-nature-dark/10 rounded-3xl animate-pulse" />
         </div>
       </div>
@@ -39,7 +39,7 @@ export function BlogPost() {
   if (error) {
     return (
       <div className="min-h-screen bg-nature-light pt-24 pb-20">
-        <div className="container mx-auto px-6">
+        <div className="site-container">
           <div className="bg-red-50 border border-red-200 rounded-lg p-6">
             <p className="text-red-800">
               Une erreur de securite a ete detectee dans le contenu.
@@ -56,7 +56,7 @@ export function BlogPost() {
         <img src={post.coverImage.url} alt={post.title} className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/30"></div>
         <div className="absolute bottom-0 left-0 w-full p-6 md:p-12 bg-gradient-to-t from-black/80 to-transparent">
-          <div className="container mx-auto">
+          <div className="site-container">
             <Link
               to="/blog"
               className="inline-flex items-center text-white/80 hover:text-white mb-6 text-sm font-display tracking-widest transition-colors"
@@ -78,7 +78,7 @@ export function BlogPost() {
         </div>
       </div>
 
-      <div className="container mx-auto px-6 max-w-3xl">
+      <div className="mx-auto w-full px-6 max-w-3xl">
         <div className="flex gap-2 mb-8 flex-wrap">
           {post.tags.map((tag) => (
             <span

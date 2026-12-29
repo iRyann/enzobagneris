@@ -32,7 +32,7 @@ export function ActivitiesCatalogPage() {
 function ActivitiesHero() {
   return (
     <section className="bg-nature-dark text-nature-light pt-12 pb-24">
-      <div className="container mx-auto px-6 text-center">
+      <div className="site-container text-center">
         <p className="text-nature-accent font-display font-bold uppercase tracking-widest text-xs mb-4">
           Médiation scientifique
         </p>
@@ -56,7 +56,7 @@ function ActivitiesGrid({
   onSelect: (activity: Activity) => void;
 }) {
   return (
-    <section className="container mx-auto px-6 py-20">
+    <section className="site-container py-20">
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
         {loading
           ? Array.from({ length: 2 }).map((_, i) => (
@@ -128,7 +128,7 @@ function ActivitySheet({ activity, onBack }: { activity: Activity; onBack: () =>
   const targets = activityAudiences;
 
   return (
-    <div className="container mx-auto px-6">
+    <div className="site-container">
       <button
         type="button"
         onClick={onBack}
@@ -235,7 +235,7 @@ function ActivitySheet({ activity, onBack }: { activity: Activity; onBack: () =>
 function CustomProjectCta() {
   return (
     <section className="bg-nature-accent/10 py-16">
-      <div className="container mx-auto px-6 text-center">
+      <div className="site-container text-center">
         <h2 className="font-display text-3xl md:text-4xl text-nature-dark mb-4">
           Un besoin spécifique ?
         </h2>
@@ -257,7 +257,7 @@ function CustomProjectCta() {
 function AudienceSection() {
   return (
     <section className="py-24">
-      <div className="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div className="site-container grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div>
           <h2 className="font-display text-3xl md:text-4xl text-nature-dark mb-6">
             Un catalogue modulaire pour tous les publics

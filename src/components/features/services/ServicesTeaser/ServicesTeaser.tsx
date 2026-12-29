@@ -8,10 +8,10 @@ export function ServicesTeaser() {
   const { services } = useServices();
 
   return (
-    <section className="py-24 bg-nature-light overflow-hidden">
-      <div className="container mx-auto px-6">
-        <div className="text-center mb-24 relative">
-          <h2 className="font-display text-6xl md:text-8xl text-nature-dark relative inline-block pb-6">
+    <section className="py-16 md:py-24 bg-nature-light overflow-hidden">
+      <div className="site-container">
+        <div className="text-center mb-16 md:mb-24 relative">
+          <h2 className="font-display text-5xl md:text-7xl text-nature-dark relative inline-block pb-6">
             ACTIVITÉS PRO
             <span className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-24 h-2 bg-nature-accent rounded-full"></span>
           </h2>
@@ -20,7 +20,7 @@ export function ServicesTeaser() {
           </p>
         </div>
 
-        <div className="space-y-32">
+        <div className="space-y-20 md:space-y-28">
           {services.map((service) => (
             <ServiceCard key={service.id} service={service} />
           ))}

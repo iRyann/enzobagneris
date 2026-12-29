@@ -24,7 +24,7 @@ export function PortfolioPage() {
 
 function PortfolioHeader() {
   return (
-    <div className="container mx-auto px-6 mb-12">
+    <div className="site-container mb-12">
       <h1 className="font-display text-5xl md:text-7xl text-nature-dark mb-4 uppercase tracking-tighter">
         Mon Portfolio
       </h1>

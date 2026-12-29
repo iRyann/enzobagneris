@@ -32,7 +32,7 @@ export function CVPage() {
     <div className="bg-nature-light min-h-screen pt-24 pb-20 animate-in fade-in duration-700">
       <CvHeader />
 
-      <div className="container mx-auto px-6 grid lg:grid-cols-12 gap-12">
+      <div className="site-container grid lg:grid-cols-12 gap-12">
         <aside className="lg:col-span-4 space-y-12">
           <SkillsSection />
           <SoftSkillsSection />
@@ -54,7 +54,7 @@ function CvHeader() {
   const { profile } = cvData;
 
   return (
-    <section className="container mx-auto px-6 mb-20">
+    <section className="site-container mb-20">
       <div className="bg-white rounded-[3rem] shadow-xl p-8 md:p-12 border border-nature-dark/5 flex flex-col md:flex-row gap-12 items-center">
         <div className="relative w-64 h-64 flex-shrink-0">
           <div className="absolute inset-0 bg-nature-accent/20 rounded-full blur-2xl transform translate-x-4 translate-y-4"></div>
@@ -325,7 +325,7 @@ function CvFooterCta() {
   const { footerCta } = cvData;
 
   return (
-    <div className="container mx-auto px-6 mt-20 text-center">
+    <div className="site-container mt-20 text-center">
       <p className="font-serif text-xl text-nature-dark mb-6">{footerCta.text}</p>
       <Link
         to={footerCta.to}
