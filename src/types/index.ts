@@ -8,3 +8,4 @@ export type { APIError } from './error.types';
 export type { APIResponse, EndpointConfig, RequestOptions } from './api.types';
 export type { AsyncState, PaginatedResponse, PartialExcept, SearchFilters } from './utility.types';
 export { AppError, NotFoundError, ValidationError } from './error.types';
+export type { CvData, CvEntry, CvSkillGroup } from './cv.types';

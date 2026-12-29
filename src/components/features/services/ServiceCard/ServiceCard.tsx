@@ -14,7 +14,7 @@ export interface ServiceCardProps {
 export function ServiceCard({ service }: ServiceCardProps) {
   return (
     <div
-      className={`flex flex-col md:flex-row items-center gap-12 ${
+      className={`flex flex-col md:flex-row items-center gap-8 md:gap-12 lg:gap-16 ${
         service.reverseLayout ? 'md:flex-row-reverse' : ''
       }`}
     >
@@ -28,16 +28,16 @@ export function ServiceCard({ service }: ServiceCardProps) {
           <img
             src={service.image.url}
             alt={service.image.alt}
-            className="w-full h-80 md:h-[500px] object-cover filter sepia-[.3] transition-all duration-500 group-hover:sepia-0 group-hover:scale-105"
+            className="w-full aspect-[4/3] object-cover filter sepia-[.3] transition-all duration-500 group-hover:sepia-0 group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-nature-dark/80 via-transparent to-transparent opacity-60"></div>
         </div>
       </div>
 
       <div
-        className={`w-full md:w-1/2 space-y-6 ${service.reverseLayout ? 'md:pr-12' : 'md:pl-12'}`}
+        className={`w-full md:w-1/2 space-y-6 ${service.reverseLayout ? 'lg:pr-8' : 'lg:pl-8'}`}
       >
-        <h3 className="font-heading font-bold text-4xl text-nature-dark leading-tight">
+        <h3 className="font-heading font-bold text-3xl lg:text-4xl text-nature-dark leading-tight">
           {service.title}
         </h3>
         <div className="h-1 w-20 bg-nature-accent"></div>

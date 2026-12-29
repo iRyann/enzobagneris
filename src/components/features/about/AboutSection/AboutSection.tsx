@@ -8,7 +8,7 @@ import { PartnersList } from "../PartnersList/PartnersList";
 export function AboutSection() {
   return (
     <section className="py-16 md:py-20 bg-nature-light relative">
-      <div className="container mx-auto px-6">
+      <div className="site-container">
         <div className="text-center mb-10">
           <p className="font-heading italic text-2xl md:text-3xl text-nature-dark/80">
             "Ils m'ont fait confiance"
@@ -18,7 +18,7 @@ export function AboutSection() {
         <PartnersList />
 
         <div className="grid md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-10 md:gap-16 items-center max-w-5xl mx-auto">
-          <div className="order-2 md:order-1 w-full max-w-xs md:max-w-sm mx-auto">
+          <div className="order-2 md:order-1 w-full max-w-[15rem] md:max-w-sm mx-auto">
             <div className="w-full aspect-square rounded-full overflow-hidden border-8 border-nature-soft shadow-xl">
               <img
                 src="/assets/images/presentation/home/profile.jpeg"
@@ -33,7 +33,7 @@ export function AboutSection() {
               <p className="font-heading italic text-xl text-nature-accent mb-2">
                 Qui suis-je ?
               </p>
-              <h2 className="font-display text-5xl text-nature-dark relative inline-block">
+              <h2 className="font-display text-4xl md:text-5xl text-nature-dark relative inline-block">
                 ENZO BAGNERIS
                 <span className="absolute -bottom-2 left-0 w-1/3 h-2 bg-nature-accent"></span>
               </h2>

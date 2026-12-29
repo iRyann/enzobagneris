@@ -2,126 +2,108 @@
   "profile": {
     "name": "Enzo Bagneris",
     "title": "Chargé de mission Éducation à l'Environnement & Coordinateur de projets",
-    "subtitle": "Bonjour, je suis",
-    "intro": "\"Passionné, investi et pédagogue ; je souhaite mettre à profit mes compétences en animation et contribuer à la préservation de l'environnement et à la sensibilisation auprès de différents publics.\"",
+    "intro": "Passionné, investi et pédagogue, je mets mes compétences en animation au service de la préservation de l'environnement et de la sensibilisation de tous les publics, des scolaires aux entreprises.",
     "email": "contact@enzobagneris.fr",
-    "license": "PERMIS B",
+    "license": "Permis B",
     "photo": {
       "url": "/assets/images/presentation/home/profile.jpeg",
       "alt": "Enzo Bagneris"
     }
   },
-  "skills": {
-    "environment": [
-      "Élaboration d'animations",
-      "Encadrement de groupes",
-      "Suivi scientifique (quadra)",
-      "Connaissance milieu montagnard"
-    ],
-    "techniques": [
-      "Tronçonneuse & débroussailleuse",
-      "Entretien espaces naturels",
-      "Aménagements pour la faune et la flore"
-    ]
-  },
-  "softSkills": [
-    "Investi",
-    "Esprit d'équipe",
-    "Affable",
-    "Soigneux",
-    "Autonome",
-    "Créatif"
-  ],
-  "interests": [
-    {
-      "label": "Randonnée",
-      "icon": "Mountain"
-    },
-    {
-      "label": "Terrariums",
-      "icon": "Leaf"
-    },
-    {
-      "label": "Graphisme",
-      "icon": "Briefcase"
-    }
-  ],
   "experience": [
     {
       "title": "Chargé de mission Éducation à l'Environnement & Coordinateur de projets",
-      "date": "En poste (CDD)",
-      "location": "AJT - Association des Jardiniers de Tournefeuille",
+      "organization": "AJT – Association des Jardiniers de Tournefeuille",
+      "period": "En cours · CDD",
       "highlights": [
         "Conception et animation d'ateliers d'éducation à l'environnement pour les scolaires.",
         "Programme d'animations nature à l'année pour le CSE de Thales Alenia Space (Toulouse).",
         "Étude naturaliste et audit écologique du site d'Aumovio (Basso Cambo).",
         "Mise en œuvre d'expérimentations pour l'INRAE.",
         "Coordination des projets de l'association."
-      ],
-      "variant": "featured"
+      ]
     },
     {
-      "title": "Agent Espaces verts & Animateur nature",
-      "date": "Mai - Juillet 2023",
-      "location": "Écocentre Pierre & Terre - Riscle",
+      "title": "Employé polyvalent",
+      "organization": "Point Vert",
+      "location": "Lembeye · Lescar",
+      "period": "2023 – 2025 · missions",
+      "highlights": [
+        "Entretien des plantes, conseil client, gestion des stocks et caisse."
+      ]
+    },
+    {
+      "title": "Agent espaces verts & Animateur nature",
+      "organization": "Écocentre Pierre & Terre",
+      "location": "Riscle",
+      "period": "Mai – juil. 2023",
       "highlights": [
         "Entretien et maintenance du site naturel.",
         "Création de supports de sensibilisation au développement durable.",
         "Projet en autonomie : rénovation d'un hôtel à insectes."
       ],
       "link": {
-        "label": "Voir le projet \"Hôtel à insectes\" en détail",
+        "label": "Voir le projet « Hôtel à insectes »",
         "to": "/blog/hotel-insectes"
-      },
-      "variant": "standard"
+      }
     },
     {
-      "title": "Agent - Parc National des Pyrénées",
-      "date": "Juin-Juil 2022 / Janv 2020",
-      "location": "Luz-St-Sauveur",
+      "title": "Agent",
+      "organization": "Parc national des Pyrénées",
+      "location": "Luz-Saint-Sauveur",
+      "period": "Juin – juil. 2022 · janv. 2020",
       "highlights": [
         "Suivi scientifique de la faune et de la flore.",
         "Sensibilisation et éducation à l'environnement.",
-        "Animation de visites guidées et ateliers pédagogiques.",
+        "Animation de visites guidées et d'ateliers pédagogiques.",
         "Surveillance et préservation des habitats naturels."
-      ],
-      "variant": "standard"
-    },
-    {
-      "title": "Employé polyvalent",
-      "date": "2023 - 2025 (Missions)",
-      "location": "Point Vert - (Lembeye / Lescar)",
-      "summary": "Entretien des plantes, conseil client, gestion des stocks et caisse.",
-      "variant": "muted"
+      ]
     }
   ],
   "education": [
     {
-      "date": "Juin 2024 • LPA Oloron",
-      "title": "BAC professionnel GMNF",
-      "description": "Gestion des Milieux Naturels et de la Faune.",
-      "accent": "dark"
+      "title": "Bac professionnel GMNF",
+      "organization": "LPA Oloron",
+      "period": "2024",
+      "highlights": ["Gestion des Milieux Naturels et de la Faune."]
     },
     {
-      "date": "Juin 2024 • LPA Oloron",
-      "title": "Brevet initiateur montagnisme",
-      "description": "Formation d'encadrement de groupe en montagne.",
-      "accent": "soft"
+      "title": "Brevet d'initiateur montagnisme",
+      "organization": "LPA Oloron",
+      "period": "2024",
+      "highlights": ["Encadrement de groupes en montagne."]
     }
   ],
   "certifications": [
     {
-      "title": "Diplôme SST",
-      "description": "Sauveteur Secouriste au Travail (2023)"
+      "title": "Sauveteur Secouriste du Travail (SST)",
+      "period": "2023"
     },
     {
-      "title": "SNU & MIG",
-      "description": "Service National Universel (2023)"
+      "title": "Service National Universel (SNU & MIG)",
+      "period": "2023"
     }
   ],
-  "footerCta": {
-    "text": "Vous souhaitez en savoir plus sur ma démarche ?",
-    "label": "EXPLORER LE PORTFOLIO",
-    "to": "/portfolio"
-  }
+  "skills": [
+    {
+      "label": "Environnement & animation",
+      "items": [
+        "Conception d'animations",
+        "Encadrement de groupes",
+        "Suivi scientifique (quadrats)",
+        "Coordination de projets",
+        "Connaissance du milieu montagnard"
+      ]
+    },
+    {
+      "label": "Techniques",
+      "items": [
+        "Tronçonneuse & débroussailleuse",
+        "Entretien des espaces naturels",
+        "Aménagements pour la faune et la flore"
+      ]
+    }
+  ],
+  "qualities": ["Investi", "Esprit d'équipe", "Affable", "Soigneux", "Autonome", "Créatif"],
+  "interests": ["Randonnée", "Terrariums", "Graphisme"]
 }

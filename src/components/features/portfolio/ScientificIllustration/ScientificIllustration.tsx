@@ -9,7 +9,7 @@ export function ScientificIllustration() {
       <div className="absolute -left-20 top-20 w-96 h-96 bg-nature-light/5 rounded-full blur-3xl"></div>
       <div className="absolute right-0 bottom-0 w-[500px] h-[500px] bg-nature-accent/10 rounded-full blur-3xl"></div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="site-container relative z-10">
         <div className="flex flex-col lg:flex-row items-center gap-16">
           <div className="lg:w-1/3 space-y-8">
             <div>

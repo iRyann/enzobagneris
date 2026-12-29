@@ -60,7 +60,7 @@ export function ServicesPage() {
 
 function ServicesIntro() {
   return (
-    <section className="container mx-auto px-6 mb-20 text-center">
+    <section className="site-container mb-20 text-center">
       <h1 className="font-display text-5xl md:text-7xl text-nature-dark mb-6">OFFRE DE PRESTATIONS</h1>
       <div className="h-1 w-24 bg-nature-accent mx-auto mb-8"></div>
       <p className="font-serif text-xl text-nature-muted max-w-3xl mx-auto leading-relaxed">
@@ -74,7 +74,7 @@ function ServicesIntro() {
 
 function ServicesAnchors() {
   return (
-    <div className="container mx-auto px-6 mb-24">
+    <div className="site-container mb-24">
       <div className="grid md:grid-cols-3 gap-6">
         <a
           href="#public"
@@ -113,7 +113,7 @@ function ServicesAnchors() {
 
 function PublicSection() {
   return (
-    <section id="public" className="container mx-auto px-6 scroll-mt-28">
+    <section id="public" className="site-container scroll-mt-28">
       <div className="flex flex-col md:flex-row gap-12 items-start">
         <div className="md:w-1/3 sticky top-32">
           <span className="text-nature-accent font-display font-bold text-lg tracking-widest uppercase mb-2 block">
@@ -174,7 +174,7 @@ function SchoolSection() {
     <section id="scolaire" className="relative bg-nature-dark text-nature-light py-24 scroll-mt-28 overflow-hidden">
       <div className="absolute top-0 right-0 w-64 h-64 bg-nature-light/5 rounded-full blur-3xl"></div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="site-container relative z-10">
         <div className="flex flex-col md:flex-row-reverse gap-12 items-start">
           <div className="md:w-1/3 sticky top-32">
             <span className="text-nature-light/70 font-display font-bold text-lg tracking-widest uppercase mb-2 block">
@@ -231,7 +231,7 @@ function SchoolSection() {
 
 function EnterpriseSection() {
   return (
-    <section id="entreprise" className="container mx-auto px-6 pb-24 scroll-mt-28">
+    <section id="entreprise" className="site-container pb-24 scroll-mt-28">
       <div className="flex flex-col md:flex-row gap-12 items-start">
         <div className="md:w-1/3 sticky top-32">
           <span className="text-nature-dark/60 font-display font-bold text-lg tracking-widest uppercase mb-2 block">
@@ -295,7 +295,7 @@ function EnterpriseSection() {
 function ServicesCta() {
   return (
     <div className="bg-nature-accent/10 py-20 text-center mt-20">
-      <div className="container mx-auto px-6">
+      <div className="site-container">
         <h2 className="font-display text-3xl md:text-4xl text-nature-dark mb-6">UN PROJET SPÉCIFIQUE ?</h2>
         <p className="font-serif text-lg text-nature-muted mb-8 max-w-2xl mx-auto">
           Chaque groupe est unique. Contactez-moi pour construire ensemble une intervention adaptée à

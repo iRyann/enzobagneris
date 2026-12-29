@@ -8,6 +8,15 @@ importers:
 
   .:
     dependencies:
+      '@fontsource-variable/lora':
+        specifier: ^6.0.1
+        version: 6.0.1
+      '@fontsource-variable/playfair-display':
+        specifier: ^6.0.1
+        version: 6.0.1
+      '@fontsource/playfair-display-sc':
+        specifier: ^6.0.1
+        version: 6.0.1
       '@supabase/supabase-js':
         specifier: ^2.49.8
         version: 2.105.4
@@ -66,15 +75,6 @@ importers:
       autoprefixer:
         specifier: ^10.4.23
         version: 10.4.23(postcss@8.5.6)
-      fontsource-lora:
-        specifier: ^4.0.0
-        version: 4.0.0
-      fontsource-playfair-display:
-        specifier: ^4.0.0
-        version: 4.0.0
-      fontsource-playfair-display-sc:
-        specifier: ^4.0.0
-        version: 4.0.0
       postcss:
         specifier: ^8.5.6
         version: 8.5.6
@@ -2198,6 +2198,15 @@ packages:
 
   '@floating-ui/utils@0.2.11':
     resolution: {integrity: sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==}
+
+  '@fontsource-variable/lora@6.0.1':
+    resolution: {integrity: sha512-1fPtwynkNqGzY6aM5zlGQxA+akDED07+AdyQw49XWrSuk9Zt13AcLop6Y1PovZaygMz8p69xfboiveoglqFsvQ==}
+
+  '@fontsource-variable/playfair-display@6.0.1':
+    resolution: {integrity: sha512-B4OlQd9TevJ37IcT9n5Bdxh5UCnnALbQ2v+c5GLtAiblL0QptKZ6oMN5LpZQt3qZygaCP2vzSXKiXNd66GtylQ==}
+
+  '@fontsource/playfair-display-sc@6.0.1':
+    resolution: {integrity: sha512-rsgY+FJ/8Y2elu7NnGTjoUHozrwpCCzTMA+qK/10Ej5l7X+9sRc+znbR5kRJjevqfQfzkxau3Uv0CKgU4qjViw==}
 
   '@formatjs/ecma402-abstract@1.18.2':
     resolution: {integrity: sha512-+QoPW4csYALsQIl8GbN14igZzDbuwzcpWrku9nyMXlaqAlwRBgl5V+p0vWMGFqHOw37czNXaP/lEk4wbLgcmtA==}
@@ -6011,18 +6020,6 @@ packages:
     peerDependenciesMeta:
       debug:
         optional: true
-
-  fontsource-lora@4.0.0:
-    resolution: {integrity: sha512-/1ZRR7cmUO6+PwR7cJNYKugu5YuzgpdZYHup+vF+uOHGUqRqtZlt/xhjvQrIrbUPQBrcA9Ma/LoLG9Zb0jPaUA==}
-    deprecated: Package relocated. Please install and migrate to @fontsource/lora.
-
-  fontsource-playfair-display-sc@4.0.0:
-    resolution: {integrity: sha512-bjvXpyI0bBnE+v2+m/Eec+i3vFvFGj8XI0ezInC2U5/7J2W4drVgMQ9roqKkw7B/9Bo7UFr+cHy93i47690U2A==}
-    deprecated: Package relocated. Please install and migrate to @fontsource/playfair-display-sc.
-
-  fontsource-playfair-display@4.0.0:
-    resolution: {integrity: sha512-n6Q7jEFuRSgRprdPsIOT622gDpEuUCV/y99RK/ZBAhPjCBhjpmuxJahX8Vx53GmSm3h7WaIVuE4vsgPLWShkqQ==}
-    deprecated: Package relocated. Please install and migrate to @fontsource/playfair-display.
 
   for-in@1.0.2:
     resolution: {integrity: sha512-7EwmXrOjyL+ChxMhmG5lnW9MPt1aIeZEwKhQzoBUdTV0N3zuwWDZYVJatDvZ2OyzPUvdIAZDsCetk3coyMfcnQ==}
@@ -13181,6 +13178,12 @@ snapshots:
 
   '@floating-ui/utils@0.2.11': {}
 
+  '@fontsource-variable/lora@6.0.1': {}
+
+  '@fontsource-variable/playfair-display@6.0.1': {}
+
+  '@fontsource/playfair-display-sc@6.0.1': {}
+
   '@formatjs/ecma402-abstract@1.18.2':
     dependencies:
       '@formatjs/intl-localematcher': 0.5.4
@@ -18167,12 +18170,6 @@ snapshots:
   follow-redirects@1.16.0(debug@4.3.4):
     optionalDependencies:
       debug: 4.3.4
-
-  fontsource-lora@4.0.0: {}
-
-  fontsource-playfair-display-sc@4.0.0: {}
-
-  fontsource-playfair-display@4.0.0: {}
 
   for-in@1.0.2: {}
 

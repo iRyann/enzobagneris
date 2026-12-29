@@ -23,7 +23,7 @@ export function ContactInfo() {
       <div className="absolute top-0 left-0 w-96 h-96 bg-nature-accent/10 rounded-full blur-3xl transform -translate-x-1/2 -translate-y-1/2"></div>
       <div className="absolute bottom-0 right-0 w-[30rem] h-[30rem] bg-nature-dark/50 rounded-full blur-3xl border border-nature-light/5"></div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="site-container relative z-10">
         <div className="max-w-4xl mx-auto text-center space-y-8 mb-16">
           <h2 className="font-display text-5xl md:text-7xl text-nature-light">
             TRAVAILLONS ENSEMBLE

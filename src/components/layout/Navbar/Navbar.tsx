@@ -29,7 +29,7 @@ export function Navbar() {
           : 'bg-transparent py-6'
       }`}
     >
-      <div className="container mx-auto px-6 flex justify-between items-center">
+      <div className="site-container flex justify-between items-center">
         <Link
           to={{ pathname: '/', hash: '#home' }}
           onClick={closeMenu}
@@ -46,7 +46,7 @@ export function Navbar() {
           <span className="sm:hidden">EB</span>
         </Link>
 
-        <div className="hidden md:flex space-x-8">
+        <div className="hidden lg:flex gap-8">
           {navigationConfig.map((item) => (
             <NavItem
               key={item.label}
@@ -58,7 +58,7 @@ export function Navbar() {
         </div>
 
         <button
-          className="md:hidden focus:outline-none"
+          className="lg:hidden focus:outline-none"
           onClick={() => setIsMobileMenuOpen((open) => !open)}
           aria-label="Ouvrir le menu"
         >
