@@ -6,7 +6,7 @@
 import { writeFileSync } from 'node:fs';
 
 const SITE = 'https://www.enzobagneris.fr';
-const STATIC = ['/', '/services', '/portfolio', '/blog', '/about', '/mentions-legales'];
+const STATIC = ['/', '/services', '/blog', '/about', '/mentions-legales'];
 
 async function blogPaths() {
   const url = process.env.PUBLIC_SUPABASE_URL;

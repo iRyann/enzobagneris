@@ -1,5 +1,6 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { ScientificIllustration } from '@/components/features/services';
 import { PageHeader } from '@/components/ui';
 import { activityAudiences } from '@/data/activities';
 import { useActivities, usePageMeta } from '@/hooks';
@@ -63,10 +64,17 @@ export function ActivitiesCatalogPage() {
               }
             />
             <ActivitiesGrid activities={activities} loading={loading} onOpen={open} />
-            <CustomProjectCta />
           </>
         )}
       </div>
+      {!selected && (
+        <>
+          <ScientificIllustration />
+          <div className="site-container max-w-6xl">
+            <CustomProjectCta />
+          </div>
+        </>
+      )}
     </div>
   );
 }

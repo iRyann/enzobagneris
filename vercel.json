@@ -1,6 +1,7 @@
 {
   "redirects": [
-    { "source": "/services-prestations", "destination": "/services", "permanent": true }
+    { "source": "/services-prestations", "destination": "/services", "permanent": true },
+    { "source": "/portfolio", "destination": "/blog", "permanent": true }
   ],
   "rewrites": [
     {
