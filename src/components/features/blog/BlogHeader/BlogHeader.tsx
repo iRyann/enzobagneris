@@ -1,14 +1,16 @@
+import { PageHeader } from '@/components/ui';
 
 /**
  * En-tete de la page blog.
  */
 export function BlogHeader() {
   return (
-    <div className="mb-16 text-center">
-      <h1 className="font-display text-5xl md:text-7xl text-nature-dark mb-6">LE JOURNAL</h1>
-      <p className="font-serif text-xl text-nature-muted max-w-2xl mx-auto">
-        Retours d'expériences, notes de terrain et réflexions sur la médiation scientifique.
-      </p>
+    <div className="mb-12">
+      <PageHeader
+        eyebrow="Blog"
+        title="Journal de terrain"
+        lede="Retours d'expérience, notes de terrain et réflexions sur la médiation scientifique et l'éducation à l'environnement."
+      />
     </div>
   );
 }

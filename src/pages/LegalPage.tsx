@@ -1,4 +1,5 @@
 import { siteConfig } from '@/config';
+import { PageHeader } from '@/components/ui';
 import { usePageMeta } from '@/hooks';
 
 /**
@@ -16,8 +17,7 @@ export function LegalPage() {
   return (
     <div className="pt-28 pb-20 md:pt-32">
       <article className="mx-auto w-full max-w-3xl px-5 md:px-8">
-        <p className="font-display text-sm tracking-[0.2em] text-nature-accent">INFORMATIONS</p>
-        <h1 className="mt-2 font-display text-4xl text-nature-dark md:text-5xl">Mentions légales</h1>
+        <PageHeader eyebrow="Informations" title="Mentions légales" />
 
         <div className="mt-12 space-y-10 text-[1.02rem] leading-relaxed text-nature-text/85">
           <LegalSection title="Éditeur du site">

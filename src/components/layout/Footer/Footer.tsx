@@ -6,17 +6,17 @@ import { Link } from 'react-router-dom';
 export function Footer() {
   return (
     <footer className="bg-nature-light border-t border-nature-dark/10 py-12">
-      <div className="site-container flex flex-col md:flex-row justify-between items-center gap-6">
-        <div className="text-center md:text-left">
+      <div className="site-container flex flex-col items-center gap-6 lg:flex-row lg:justify-between">
+        <div className="shrink-0 text-center lg:text-left">
           <Link
             to={{ pathname: '/', hash: '#home' }}
-            className="font-display font-bold text-2xl text-nature-dark tracking-widest"
+            className="whitespace-nowrap font-display font-bold text-2xl text-nature-dark tracking-widest"
           >
             ENZO BAGNERIS
           </Link>
         </div>
 
-        <nav aria-label="Pied de page" className="flex flex-wrap justify-center gap-x-8 gap-y-3 font-serif text-sm text-nature-muted uppercase tracking-widest">
+        <nav aria-label="Pied de page" className="flex flex-wrap justify-center gap-x-6 gap-y-3 font-serif text-xs text-nature-muted uppercase tracking-widest">
           {[
             { label: 'Accueil', to: '/' },
             { label: 'Services', to: '/services' },
@@ -31,7 +31,7 @@ export function Footer() {
           ))}
         </nav>
 
-        <div className="text-xs text-nature-muted/60 text-center md:text-right">
+        <div className="shrink-0 text-xs text-nature-muted/60 text-center lg:text-right">
           <p>© {new Date().getFullYear()} Enzo Bagneris. Tous droits réservés.</p>
         </div>
       </div>
