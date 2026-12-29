@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, Calendar, Share2, Tag } from 'lucide-react';
+import { ArrowLeft, Calendar, Tag } from 'lucide-react';
+import { siteConfig } from '@/config/site.config';
+import { ShareButtons } from '../ShareButtons/ShareButtons';
 import { useBlogPost, usePageMeta, useSanitizedHTML } from '@/hooks';
 
 /**
@@ -105,13 +107,9 @@ export function BlogPost() {
           dangerouslySetInnerHTML={{ __html: sanitized }}
         ></div>
 
-        <div className="mt-16 pt-8 border-t border-nature-dark/10 flex justify-between items-center">
+        <div className="mt-16 pt-8 border-t border-nature-dark/10 flex flex-wrap justify-between items-center gap-4">
           <span className="font-display text-nature-dark font-bold">Partager cet article</span>
-          <div className="flex gap-4">
-            <button className="p-2 rounded-full hover:bg-nature-dark/5 transition-colors text-nature-muted hover:text-nature-accent">
-              <Share2 size={20} />
-            </button>
-          </div>
+          <ShareButtons title={post.title} url={`${siteConfig.url}/blog/${post.slug}`} />
         </div>
 
         <div className="mt-12 text-center">
