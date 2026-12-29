@@ -29,3 +29,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Env files (only examples are tracked)
+.env.*
+!.env.example
+cms/.env.*
+!cms/.env.example
+
+# Strapi generated
+cms/types/
+cms/.strapi-updater.json
