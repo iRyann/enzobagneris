@@ -1,4 +1,4 @@
-import { ArrowRight, Printer } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import rawCv from '@/data/cv.json';
 import { siteConfig } from '@/config';
@@ -12,8 +12,7 @@ const cv: CvData = rawCv;
  * Mise en page editoriale : une colonne principale datee (experiences,
  * formation) et une colonne laterale (competences, certifications,
  * qualites, interets).
- * Le bouton "Imprimer / PDF" s'appuie sur la feuille d'impression du
- * navigateur, le PDF reste donc toujours a jour avec les donnees.
+ * Une feuille d'impression (Ctrl+P) le met en page sur une page A4.
  */
 export function CVPage() {
   return (
@@ -123,13 +122,6 @@ function CvHeader() {
             {phone}
           </a>
           <span>{profile.license}</span>
-          <button
-            type="button"
-            onClick={() => window.print()}
-            className="inline-flex items-center gap-2 rounded-full border border-nature-dark/30 px-4 py-1.5 font-display text-xs tracking-[0.15em] hover:bg-nature-dark hover:text-nature-light transition-colors print:hidden"
-          >
-            <Printer size={14} /> IMPRIMER / PDF
-          </button>
         </div>
       </div>
     </header>

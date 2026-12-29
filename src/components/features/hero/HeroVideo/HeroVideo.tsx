@@ -8,7 +8,7 @@ export function HeroVideo() {
   return (
     <div className="relative flex justify-center lg:justify-end items-center">
       <div
-        className="relative w-full max-w-[22rem] md:max-w-md lg:max-w-[min(100%,34rem)] aspect-[4/5] lg:aspect-square overflow-hidden shadow-2xl group transition-all duration-700"
+        className="relative w-full max-w-[22rem] md:max-w-md lg:max-w-none lg:w-[min(100%,34rem,calc(100svh-10rem))] aspect-[4/5] lg:aspect-square overflow-hidden shadow-2xl group transition-all duration-700"
         style={{ borderRadius: "48% 52% 68% 32% / 42% 66% 34% 58%" }}
       >
         <video
