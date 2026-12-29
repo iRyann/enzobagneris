@@ -30,15 +30,15 @@
   {
     "name": "Parc National des Pyrénées",
     "logo": {
-      "url": "/assets/images/placeholders/partner-placeholder.svg",
-      "alt": "Parc National des Pyrénées"
+      "url": "/assets/images/partners/parc-national-pyrenees.png",
+      "alt": "Logo du Parc national des Pyrénées"
     }
   },
   {
     "name": "Pierre & Terre",
     "logo": {
-      "url": "/assets/images/placeholders/partner-placeholder.svg",
-      "alt": "Pierre & Terre"
+      "url": "/assets/images/partners/pierre-et-terre.png",
+      "alt": "Logo de l'Écocentre Pierre & Terre"
     }
   }
 ]
