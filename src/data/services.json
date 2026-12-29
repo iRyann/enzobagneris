@@ -4,7 +4,7 @@
     "title": "Animation nature",
     "description": "Ateliers pédagogiques pour écoles, centres de loisirs ou grand public. Découverte des insectes, lecture de paysage, traces et indices... Apprendre en s'amusant au cœur du terrain.",
     "image": {
-      "url": "/assets/images/presentation/home/service-animation.jpg",
+      "url": "/assets/images/presentation/home/service-animation.webp",
       "alt": "Animation nature"
     },
     "ctaText": "Offre Scolaire",
@@ -15,7 +15,7 @@
     "title": "Études naturalistes & expérimentation",
     "description": "Inventaires faune-flore et diagnostics écologiques sur des sites d'entreprise, comme l'étude naturaliste du site d'Aumovio à Basso Cambo. Mise en œuvre de protocoles expérimentaux pour des laboratoires de recherche tels que l'INRAE.",
     "image": {
-      "url": "/assets/images/blog/observationRapaces.jpg",
+      "url": "/assets/images/blog/observationRapaces.webp",
       "alt": "Observation naturaliste à la longue-vue"
     },
     "ctaText": "Études & expertises",
@@ -26,7 +26,7 @@
     "title": "CSE & RSE",
     "description": "Des animations nature tout au long de l'année pour les comités sociaux et économiques, à l'image du programme mené avec le CSE de Thales Alenia Space à Toulouse. Ateliers, sorties et chantiers participatifs qui fédèrent les équipes autour d'un engagement RSE concret.",
     "image": {
-      "url": "/assets/images/presentation/home/service-rse.jpg",
+      "url": "/assets/images/presentation/home/service-rse.webp",
       "alt": "Animation nature pour un CSE"
     },
     "ctaText": "Détail pour les pros",

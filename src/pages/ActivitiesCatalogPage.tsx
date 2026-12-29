@@ -70,7 +70,7 @@ function ActivitiesGrid({
             className="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all text-left border border-nature-dark/10 flex flex-col"
           >
             <div className="h-64 overflow-hidden">
-              <img
+              <img loading="lazy" decoding="async"
                 src={activity.image.url}
                 alt={activity.image.alt}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -143,7 +143,7 @@ function ActivitySheet({ activity, onBack }: { activity: Activity; onBack: () =>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
         <div>
           <div className="overflow-hidden rounded-3xl shadow-2xl mb-8 border border-nature-dark/10">
-            <img src={activity.image.url} alt={activity.image.alt} className="w-full h-96 object-cover" />
+            <img loading="lazy" decoding="async" src={activity.image.url} alt={activity.image.alt} className="w-full h-96 object-cover" />
           </div>
           <div className="space-y-6">
             <span className="inline-block px-3 py-1 bg-nature-accent text-nature-light text-xs font-bold tracking-widest uppercase rounded-full">
@@ -297,8 +297,8 @@ function AudienceSection() {
         </div>
         <div className="relative">
           <div className="absolute -inset-4 bg-nature-accent/20 rounded-3xl rotate-2"></div>
-          <img
-            src="/assets/images/presentation/home/service-rse.jpg"
+          <img loading="lazy" decoding="async"
+            src="/assets/images/presentation/home/service-rse.webp"
             alt="Médiation scientifique en entreprise"
             className="relative rounded-3xl shadow-xl w-full h-full object-cover"
           />

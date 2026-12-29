@@ -20,7 +20,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <div className="group flex flex-col bg-white rounded-3xl overflow-hidden shadow-lg border border-nature-dark/10 hover:shadow-2xl transition-all duration-300 h-full">
       <div className="relative h-64 overflow-hidden flex-shrink-0">
-        <img
+        <img loading="lazy" decoding="async"
           src={project.coverImage.url}
           alt={project.coverImage.alt}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

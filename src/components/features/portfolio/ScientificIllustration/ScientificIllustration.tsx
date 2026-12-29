@@ -74,8 +74,8 @@ export function ScientificIllustration() {
               <div className="absolute inset-0 bg-black/20 transform rotate-2 blur-lg rounded-sm transition-transform duration-500 group-hover:rotate-0"></div>
 
               <div className="relative bg-[#EAE5D9] p-2 md:p-4 rounded-sm transform rotate-1 transition-transform duration-500 group-hover:rotate-0 shadow-2xl">
-                <img
-                  src="/assets/images/portfolio/ficheEspeceModel.png"
+                <img loading="lazy" decoding="async"
+                  src="/assets/images/portfolio/ficheEspeceModel.webp"
                   alt="Fiche Espèce Milan Royal - Conception Graphique Enzo Bagneris"
                   className="w-full max-w-lg h-auto object-cover border border-nature-dark/10"
                 />

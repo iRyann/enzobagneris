@@ -25,7 +25,7 @@ export function ServiceCard({ service }: ServiceCardProps) {
           } transition-transform duration-500 group-hover:rotate-0`}
         ></div>
         <div className="relative overflow-hidden rounded-[2rem] shadow-xl border-4 border-nature-light">
-          <img
+          <img loading="lazy" decoding="async"
             src={service.image.url}
             alt={service.image.alt}
             className="w-full aspect-[4/3] object-cover filter sepia-[.3] transition-all duration-500 group-hover:sepia-0 group-hover:scale-105"
