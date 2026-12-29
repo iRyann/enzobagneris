@@ -1,5 +1,33 @@
 [
   {
+    "name": "AJT Tournefeuille",
+    "logo": {
+      "url": "/assets/images/partners/ajt-tournefeuille.png",
+      "alt": "Logo des Jardiniers de Tournefeuille"
+    }
+  },
+  {
+    "name": "Thales Alenia Space",
+    "logo": {
+      "url": "/assets/images/partners/thales-alenia-space.svg",
+      "alt": "Logo Thales Alenia Space"
+    }
+  },
+  {
+    "name": "Aumovio",
+    "logo": {
+      "url": "/assets/images/partners/aumovio.png",
+      "alt": "Logo Aumovio"
+    }
+  },
+  {
+    "name": "INRAE",
+    "logo": {
+      "url": "/assets/images/partners/inrae.svg",
+      "alt": "Logo INRAE"
+    }
+  },
+  {
     "name": "Parc National des Pyrénées",
     "logo": {
       "url": "/assets/images/placeholders/partner-placeholder.svg",
@@ -11,13 +39,6 @@
     "logo": {
       "url": "/assets/images/placeholders/partner-placeholder.svg",
       "alt": "Pierre & Terre"
-    }
-  },
-  {
-    "name": "Point Vert",
-    "logo": {
-      "url": "/assets/images/placeholders/partner-placeholder.svg",
-      "alt": "Point Vert"
     }
   }
 ]

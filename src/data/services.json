@@ -11,23 +11,23 @@
     "reverseLayout": false
   },
   {
-    "id": "randonnee",
-    "title": "Randonnée & Montagnisme",
-    "description": "Sorties guidées en montagne. De la balade contemplative à l'initiation à l'orientation et au bivouac. Sécurité, convivialité et immersion totale.",
+    "id": "etudes",
+    "title": "Études naturalistes & expérimentation",
+    "description": "Inventaires faune-flore et diagnostics écologiques sur des sites d'entreprise, comme l'étude naturaliste du site d'Aumovio à Basso Cambo. Mise en œuvre de protocoles expérimentaux pour des laboratoires de recherche tels que l'INRAE.",
     "image": {
-      "url": "/assets/images/presentation/home/service-randonnée.jpeg",
-      "alt": "Randonnée et montagnisme"
+      "url": "/assets/images/blog/observationRapaces.jpg",
+      "alt": "Observation naturaliste à la longue-vue"
     },
-    "ctaText": "Sorties Grand Public",
+    "ctaText": "Études & expertises",
     "reverseLayout": true
   },
   {
     "id": "rse",
-    "title": "Team Building et RSE",
-    "description": "Renforcez la cohésion de vos équipes tout en vous engageant pour la planète. Des séminaires au vert qui ont du sens, loin des salles de réunion classiques.",
+    "title": "CSE & RSE",
+    "description": "Des animations nature tout au long de l'année pour les comités sociaux et économiques, à l'image du programme mené avec le CSE de Thales Alenia Space à Toulouse. Ateliers, sorties et chantiers participatifs qui fédèrent les équipes autour d'un engagement RSE concret.",
     "image": {
       "url": "/assets/images/presentation/home/service-rse.jpg",
-      "alt": "Team Building et RSE"
+      "alt": "Animation nature pour un CSE"
     },
     "ctaText": "Détail pour les pros",
     "reverseLayout": false
