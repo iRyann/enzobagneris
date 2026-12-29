@@ -38,11 +38,12 @@ export function Hero() {
             <p className="font-serif text-nature-text text-xl md:text-2xl leading-relaxed text-pretty">
               <strong className="text-nature-dark font-bold">
                 Médiateur scientifique environnemental
-              </strong>{' '}
-              dédié à la gestion des milieux naturels. Je conçois des expériences immersives pour{' '}
+              </strong>
+              , je conçois des animations et ateliers pédagogiques pour{' '}
               <span className="italic text-nature-accent font-medium">
-                reconnecter le public au vivant
-              </span>.
+                les milieux scolaires comme professionnels
+              </span>{' '}
+              (CSE, entreprises engagées RSE).
             </p>
           </div>
 

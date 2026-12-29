@@ -5,7 +5,7 @@ export const siteConfig = {
   name: "Enzo Bagneris",
   title: "Enzo Bagneris | Animateur Nature & Médiateur Scientifique",
   description:
-    "Médiateur scientifique environnemental dédié à la gestion des milieux naturels.",
+    "Médiateur scientifique environnemental : animations et ateliers pédagogiques pour les scolaires et les professionnels (CSE, RSE).",
   url: "https://enzobagneris.fr",
   author: {
     name: "Enzo Bagneris",

@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Enzo Bagneris",
-    "title": "Animateur Nature & Médiateur Scientifique",
+    "title": "Chargé de mission Éducation à l'Environnement & Coordinateur de projets",
     "subtitle": "Bonjour, je suis",
     "intro": "\"Passionné, investi et pédagogue ; je souhaite mettre à profit mes compétences en animation et contribuer à la préservation de l'environnement et à la sensibilisation auprès de différents publics.\"",
     "email": "contact@enzobagneris.fr",
@@ -48,6 +48,19 @@
   ],
   "experience": [
     {
+      "title": "Chargé de mission Éducation à l'Environnement & Coordinateur de projets",
+      "date": "En poste (CDD)",
+      "location": "AJT - Association des Jardiniers de Tournefeuille",
+      "highlights": [
+        "Conception et animation d'ateliers d'éducation à l'environnement pour les scolaires.",
+        "Programme d'animations nature à l'année pour le CSE de Thales Alenia Space (Toulouse).",
+        "Étude naturaliste et audit écologique du site d'Aumovio (Basso Cambo).",
+        "Mise en œuvre d'expérimentations pour l'INRAE.",
+        "Coordination des projets de l'association."
+      ],
+      "variant": "featured"
+    },
+    {
       "title": "Agent Espaces verts & Animateur nature",
       "date": "Mai - Juillet 2023",
       "location": "Écocentre Pierre & Terre - Riscle",
@@ -60,7 +73,7 @@
         "label": "Voir le projet \"Hôtel à insectes\" en détail",
         "to": "/blog/hotel-insectes"
       },
-      "variant": "featured"
+      "variant": "standard"
     },
     {
       "title": "Agent - Parc National des Pyrénées",
