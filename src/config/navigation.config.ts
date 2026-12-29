@@ -3,10 +3,10 @@
  */
 export const navigationConfig = [
   { label: 'Accueil', to: '/', hash: '#home' },
-  { label: 'À propos', to: '/about', hash: '' },
-  { label: 'Activités', to: '/services', hash: '' },
+  { label: 'Services', to: '/services', hash: '' },
   { label: 'Portfolio', to: '/portfolio', hash: '' },
   { label: 'Blog', to: '/blog', hash: '' },
+  { label: 'À propos de moi', to: '/about', hash: '' },
   { label: 'Contact', to: '/', hash: '#contact' },
 ] as const;
 

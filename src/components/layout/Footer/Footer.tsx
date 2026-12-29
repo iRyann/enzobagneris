@@ -16,20 +16,20 @@ export function Footer() {
           </Link>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-8 font-serif text-sm text-nature-muted uppercase tracking-widest">
-          <Link to={{ pathname: '/', hash: '#home' }} className="hover:text-nature-accent transition-colors">
-            Accueil
-          </Link>
-          <Link to={{ pathname: '/', hash: '#about' }} className="hover:text-nature-accent transition-colors">
-            À propos
-          </Link>
-          <Link to={{ pathname: '/portfolio', hash: '' }} className="hover:text-nature-accent transition-colors">
-            Portfolio
-          </Link>
-          <a href="#" className="hover:text-nature-accent transition-colors">
-            Mentions Légales
-          </a>
-        </div>
+        <nav aria-label="Pied de page" className="flex flex-wrap justify-center gap-x-8 gap-y-3 font-serif text-sm text-nature-muted uppercase tracking-widest">
+          {[
+            { label: 'Accueil', to: '/' },
+            { label: 'Services', to: '/services' },
+            { label: 'Portfolio', to: '/portfolio' },
+            { label: 'Blog', to: '/blog' },
+            { label: 'À propos de moi', to: '/about' },
+            { label: 'Mentions légales', to: '/mentions-legales' },
+          ].map((item) => (
+            <Link key={item.to} to={item.to} className="hover:text-nature-accent transition-colors">
+              {item.label}
+            </Link>
+          ))}
+        </nav>
 
         <div className="text-xs text-nature-muted/60 text-center md:text-right">
           <p>© {new Date().getFullYear()} Enzo Bagneris. Tous droits réservés.</p>

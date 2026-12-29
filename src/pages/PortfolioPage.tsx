@@ -1,10 +1,18 @@
 import { Link } from 'react-router-dom';
 import { PortfolioGrid, ScientificIllustration } from '@/components/features/portfolio';
+import { usePageMeta } from '@/hooks';
 
 /**
  * Page portfolio.
  */
 export function PortfolioPage() {
+  usePageMeta({
+    title: 'Portfolio : interventions et supports pédagogiques',
+    description:
+      "Exemples d'interventions de terrain et de supports de médiation scientifique conçus par Enzo Bagneris.",
+    path: '/portfolio',
+  });
+
   return (
     <div className="pt-24 bg-nature-light min-h-screen animate-in slide-in-from-bottom-4 duration-700">
       <PortfolioHeader />

@@ -7,3 +7,4 @@ export { useActivities } from './useActivities';
 export { useSanitizedHTML } from './useSanitizedHTML';
 export { useScrollToTop } from './useScrollToTop';
 export { useMediaQuery } from './useMediaQuery';
+export { usePageMeta } from './usePageMeta';

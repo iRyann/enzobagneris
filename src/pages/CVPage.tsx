@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import rawCv from '@/data/cv.json';
 import { siteConfig } from '@/config';
 import type { CvData, CvEntry } from '@/types';
+import { usePageMeta } from '@/hooks';
 
 const cv: CvData = rawCv;
 
@@ -15,6 +16,13 @@ const cv: CvData = rawCv;
  * Une feuille d'impression (Ctrl+P) le met en page sur une page A4.
  */
 export function CVPage() {
+  usePageMeta({
+    title: 'À propos de moi',
+    description:
+      "Parcours d'Enzo Bagneris : chargé de mission éducation à l'environnement, diplômé en gestion des milieux naturels et de la faune, initiateur montagnisme.",
+    path: '/about',
+  });
+
   return (
     <div className="pt-28 pb-20 md:pt-32 print:p-0 animate-in fade-in duration-700">
       <article className="site-container max-w-6xl">

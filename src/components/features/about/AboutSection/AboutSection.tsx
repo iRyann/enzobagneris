@@ -11,7 +11,7 @@ export function AboutSection() {
       <div className="site-container">
         <div className="text-center mb-10">
           <p className="font-heading italic text-2xl md:text-3xl text-nature-dark/80">
-            "Ils m'ont fait confiance"
+            « Ils m'ont fait confiance »
           </p>
         </div>
 
@@ -41,9 +41,8 @@ export function AboutSection() {
 
             <p className="text-lg leading-relaxed text-nature-text">
               Diplômé en{" "}
-              <strong>Gestion des Milieux Naturels et de la Faune</strong> et{" "}
-              <strong>Initiateur Montagnisme</strong>, je combine expertise
-              technique et passion pour la transmission.
+              <strong>Gestion des Milieux Naturels et de la Faune</strong>, je
+              combine expertise technique et passion pour la transmission.
             </p>
 
             <div className="pt-2">

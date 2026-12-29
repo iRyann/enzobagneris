@@ -1,13 +1,20 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { activityAudiences } from '@/data/activities';
-import { useActivities } from '@/hooks';
+import { useActivities, usePageMeta } from '@/hooks';
 import type { Activity, ActivityAudience } from '@/types';
 
 /**
  * Catalogue des activites.
  */
 export function ActivitiesCatalogPage() {
+  usePageMeta({
+    title: 'Services : animations nature pour écoles, CSE et grand public',
+    description:
+      "Catalogue d'ateliers nature modulables à Toulouse et environs : chaque activité se décline pour les scolaires, les entreprises (CSE, RSE) et le grand public.",
+    path: '/services',
+  });
+
   const [selectedActivity, setSelectedActivity] = useState<Activity | null>(null);
   const { activities, loading } = useActivities();
 
