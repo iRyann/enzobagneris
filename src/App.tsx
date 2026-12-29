@@ -12,7 +12,6 @@ import {
   HomePage,
   LegalPage,
   NotFoundPage,
-  PortfolioPage,
 } from '@/pages';
 
 /**
@@ -49,7 +48,7 @@ export default function App() {
           <ScrollToAnchor />
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/portfolio" element={<PortfolioPage />} />
+            <Route path="/portfolio" element={<Navigate to="/blog" replace />} />
             <Route path="/services" element={<ActivitiesCatalogPage />} />
             <Route path="/services-prestations" element={<Navigate to="/services" replace />} />
             <Route path="/blog" element={<BlogPage />} />

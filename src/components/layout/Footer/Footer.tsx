@@ -20,7 +20,6 @@ export function Footer() {
           {[
             { label: 'Accueil', to: '/' },
             { label: 'Services', to: '/services' },
-            { label: 'Portfolio', to: '/portfolio' },
             { label: 'Blog', to: '/blog' },
             { label: 'À propos de moi', to: '/about' },
             { label: 'Mentions légales', to: '/mentions-legales' },

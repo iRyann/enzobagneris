@@ -86,10 +86,10 @@ export function CVPage() {
             Envie de voir le travail de terrain ?
           </p>
           <Link
-            to="/portfolio"
+            to="/blog"
             className="group inline-flex items-center gap-2 font-display text-sm tracking-[0.15em] text-nature-dark hover:text-nature-accent transition-colors"
           >
-            EXPLORER LE PORTFOLIO
+            LIRE LE JOURNAL DE TERRAIN
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
           </Link>
         </footer>

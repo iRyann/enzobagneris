@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
  */
 export function ScientificIllustration() {
   return (
-    <section className="py-24 bg-nature-dark text-nature-light overflow-hidden relative">
+    <section className="mt-20 py-24 bg-nature-dark text-nature-light overflow-hidden relative">
       <div className="absolute -left-20 top-20 w-96 h-96 bg-nature-light/5 rounded-full blur-3xl"></div>
       <div className="absolute right-0 bottom-0 w-[500px] h-[500px] bg-nature-accent/10 rounded-full blur-3xl"></div>
 
@@ -15,14 +15,14 @@ export function ScientificIllustration() {
           <div className="lg:w-1/3 space-y-8">
             <div>
               <h2 className="font-display text-4xl md:text-5xl leading-tight mb-4">
-                Médiation visuelle & illustration
+                Supports pédagogiques sur mesure
               </h2>
               <div className="h-1 w-24 bg-nature-accent mb-6"></div>
               <p className="font-serif text-nature-light/80 text-lg leading-relaxed">
-                Au-delà de l'animation, je conçois mes propres supports
-                pédagogiques. Mon expertise me permet de traduire des concepts
-                scientifiques complexes en supports visuels attrayants et
-                rigoureux.
+                Au-delà de l'animation, je conçois et illustre mes propres
+                supports : fiches espèces, posters, livrets. Des concepts
+                scientifiques traduits en visuels clairs et rigoureux, que vos
+                publics gardent après l'intervention.
               </p>
             </div>
 
