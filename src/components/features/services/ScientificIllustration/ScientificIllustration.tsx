@@ -1,8 +1,7 @@
-import { Eye, FileSearch, PenTool } from "lucide-react";
-import { Link } from "react-router-dom";
+import { FileSearch, Hand, PenTool } from "lucide-react";
 
 /**
- * Section d'illustration scientifique.
+ * Section methode : les supports concus pour chaque animation.
  */
 export function ScientificIllustration() {
   return (
@@ -14,15 +13,16 @@ export function ScientificIllustration() {
         <div className="flex flex-col lg:flex-row items-center gap-16">
           <div className="lg:w-1/3 space-y-8">
             <div>
+              <p className="font-display text-sm tracking-[0.2em] text-nature-accent mb-3">MA MÉTHODE</p>
               <h2 className="font-display text-4xl md:text-5xl leading-tight mb-4">
-                Supports pédagogiques sur mesure
+                Chaque animation a ses supports
               </h2>
               <div className="h-1 w-24 bg-nature-accent mb-6"></div>
               <p className="font-serif text-nature-light/80 text-lg leading-relaxed">
-                Au-delà de l'animation, je conçois et illustre mes propres
-                supports : fiches espèces, posters, livrets. Des concepts
-                scientifiques traduits en visuels clairs et rigoureux, que vos
-                publics gardent après l'intervention.
+                Je n'arrive jamais les mains vides. Chaque intervention s'appuie
+                sur des supports que je conçois moi-même, illustrés ou à
+                manipuler : c'est ce qui rend la nature observable, et ce qui
+                fait qu'on s'en souvient après.
               </p>
             </div>
 
@@ -30,47 +30,35 @@ export function ScientificIllustration() {
               <div className="flex gap-4">
                 <PenTool className="text-nature-accent w-6 h-6 flex-shrink-0" />
                 <div>
-                  <h3 className="font-bold font-display text-lg">
-                    Conception sur mesure
-                  </h3>
+                  <h3 className="font-bold font-display text-lg">Illustrer</h3>
                   <p className="text-sm text-nature-light/60">
-                    Création de fiches espèces, posters éducatifs et livrets
-                    pédagogiques adaptés au public cible.
+                    Fiches espèces, affiches, livrets : je dessine et mets en
+                    page pour rendre un concept scientifique lisible d'un coup
+                    d'œil.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-4">
+                <Hand className="text-nature-accent w-6 h-6 flex-shrink-0" />
+                <div>
+                  <h3 className="font-bold font-display text-lg">Manipuler</h3>
+                  <p className="text-sm text-nature-light/60">
+                    Kits d'observation, matériaux, jeux de terrain : on apprend
+                    en touchant, en construisant, en cherchant soi-même.
                   </p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <FileSearch className="text-nature-accent w-6 h-6 flex-shrink-0" />
                 <div>
-                  <h3 className="font-bold font-display text-lg">
-                    Rigueur Scientifique
-                  </h3>
+                  <h3 className="font-bold font-display text-lg">Transmettre juste</h3>
                   <p className="text-sm text-nature-light/60">
-                    Validation des critères d'identification (ex: Milvus milvus
-                    vs Milvus migrans) et exactitude biologique.
-                  </p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <Eye className="text-nature-accent w-6 h-6 flex-shrink-0" />
-                <div>
-                  <h3 className="font-bold font-display text-lg">
-                    Impact Visuel
-                  </h3>
-                  <p className="text-sm text-nature-light/60">
-                    Mise en page soignée pour capter l'attention et faciliter la
-                    mémorisation.
+                    Chaque support est vérifié (critères d'identification,
+                    exactitude biologique) et adapté à l'âge et au public.
                   </p>
                 </div>
               </div>
             </div>
-
-            <Link
-              to={{ pathname: "/", hash: "#contact" }}
-              className="inline-block mt-4 border border-nature-light/30 px-8 py-3 rounded-full hover:bg-nature-light hover:text-nature-dark transition-all duration-300 font-display tracking-widest text-sm"
-            >
-              COMMANDER UN SUPPORT
-            </Link>
           </div>
 
           <div className="lg:w-2/3 w-full flex justify-center">
